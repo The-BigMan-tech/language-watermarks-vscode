@@ -1,0 +1,248 @@
+/* Tune as needed */
+:root {
+    --watermark-size: 50px;
+    --watermark-opacity: 0.3;
+    --watermark-bottom: 25px;
+    --watermark-right: 25px;
+}
+
+/* Shared watermark placement & styling */
+.monaco-editor::after {
+    content: "";
+    z-index: 10;
+    position: absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+    bottom: var(--watermark-bottom);
+    right: var(--watermark-right);
+    width: var(--watermark-size);
+    height: var(--watermark-size);
+    opacity: var(--watermark-opacity);
+}
+
+/* Hide the minimap watermark inside Git diff views */
+.monaco-diff-editor .monaco-editor::after {
+    display: none !important;
+}
+
+/* 
+    1. WEB & MARKUP
+*/
+
+/* HTML5 */
+[data-mode-id="html"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* CSS3 */
+[data-mode-id="css"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* SCSS / Sass */
+[data-mode-id="scss"] .monaco-editor::after,
+[data-mode-id="sass"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Markdown */
+[data-mode-id="markdown"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* ==========================================================================
+   2. JAVASCRIPT, TYPESCRIPT & FRAMEWORKS
+/* JavaScript — brand yellow #F7DF1E */
+[data-mode-id="javascript"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* TypeScript — brand blue #3178C6 */
+[data-mode-id="typescript"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* React JSX & TSX */
+[data-mode-id="javascriptreact"] .monaco-editor::after,
+[data-mode-id="typescriptreact"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Vue */
+[data-mode-id="vue"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Svelte */
+[data-mode-id="svelte"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Astro */
+[data-mode-id="astro"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* SolidJS (Compound file overrides) */
+.monaco-editor[data-uri$=".solid.jsx" i]::after,
+.monaco-editor[data-uri$=".solid.tsx" i]::after {
+    /* background-image: url("..."); */
+}
+
+/* Angular Components */
+.monaco-editor[data-uri$=".component.ts" i]::after {
+    /* background-image: url("..."); */
+}
+
+/* ==========================================================================
+   3. GENERAL-PURPOSE & SYSTEMS LANGUAGES
+   ========================================================================== */
+
+/* Python */
+[data-mode-id="python"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Go */
+[data-mode-id="go"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Rust */
+[data-mode-id="rust"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* C */
+[data-mode-id="c"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* C++ */
+[data-mode-id="cpp"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* C# */
+[data-mode-id="csharp"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Java */
+[data-mode-id="java"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* PHP */
+[data-mode-id="php"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Ruby */
+[data-mode-id="ruby"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Shell / Bash */
+[data-mode-id="shellscript"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* ==========================================================================
+   4. DATABASES & QUERY LANGUAGES
+   ========================================================================== */
+
+/* Generic SQL */
+[data-mode-id="sql"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* SQL Dialects (Compound suffixes) */
+.monaco-editor[data-uri$=".mysql.sql" i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri$=".pg.sql" i]::after,
+.monaco-editor[data-uri$=".pgsql.sql" i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri$=".sqlite.sql" i]::after {
+    /* background-image: url("..."); */
+}
+
+/* Prisma Schema */
+[data-mode-id="prisma"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* GraphQL */
+[data-mode-id="graphql"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* ==========================================================================
+   5. DATA, DEVOPS & CONFIGURATION FILES
+   ========================================================================== */
+
+/* Generic JSON & YAML */
+[data-mode-id="json"] .monaco-editor::after,
+[data-mode-id="jsonc"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+[data-mode-id="yaml"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Docker */
+[data-mode-id="dockerfile"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Terraform */
+[data-mode-id="terraform"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* KCL */
+[data-mode-id="kcl"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Goose */
+[data-mode-id="goose"] .monaco-editor::after {
+    /* background-image: url("..."); */
+}
+
+/* Specific Config File Overrides */
+.monaco-editor[data-uri$="/package.json" i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri$="/tsconfig.json" i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri$="/docker-compose.yml" i]::after,
+.monaco-editor[data-uri$="/docker-compose.yaml" i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri*="/.env" i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri*="/vite.config." i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri*="/next.config." i]::after {
+    /* background-image: url("..."); */
+}
+
+.monaco-editor[data-uri*="/tailwind.config." i]::after {
+    /* background-image: url("..."); */
+}
