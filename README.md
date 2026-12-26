@@ -4,7 +4,7 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 
 ![Per-language watermark icons in VS Code](./preview.png)
 
-## Table of Contents
+## Table of Contents 📑
 
 - [Introduction](#introduction)
   - [What It Does](#what-it-does)
@@ -18,7 +18,7 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 - [Suggestions & Issues](#suggestions--issues)
 - [Credits & Disclaimer](#credits--disclaimer)
 
-## Introduction
+## Introduction 📖
 
 ### What It Does
 
@@ -34,7 +34,7 @@ When you jump between two similar languages under the same color theme (like Jav
 - Developers who frequently juggle two or more similar programming languages.
   
 
-## How to Use It
+## How to Use It 🔧
 
 ### 1. Prerequisites
 
@@ -70,7 +70,8 @@ When you jump between two similar languages under the same color theme (like Jav
 | :--- | :--- | :--- |
 | _Add entries here_ | `data-mode-id` or `data-uri$` | _e.g., `main.rs`, `Dockerfile`_ |
 
-## Suggestions & Issues
+
+## Suggestions & Issues 💬
 
 Pull requests are disabled to keep `watermarks.css` diffs clean and centrally reviewed.
 
@@ -78,6 +79,7 @@ Pull requests are disabled to keep `watermarks.css` diffs clean and centrally re
   
 - **Rendering bugs:** If an icon renders incorrectly on a recent stable version of VS Code, open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) with your VS Code version and reproduction details. Issues on outdated VS Code versions or Insiders builds may be closed.
 
-## Credits & Disclaimer
+
+## Credits & Disclaimer ⚖️
 
 Releasing this repository under the MIT License does not mean every embedded icon is MIT-licensed. Check the comments in `watermarks.css` for per-icon attribution details, as licenses for some icons could not be verified.
