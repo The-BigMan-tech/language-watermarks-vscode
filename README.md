@@ -94,6 +94,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | Kotlin | language id: kotlin | Main.kt |
 | Swift | language id: swift | ContentView.swift |
 | Dart | language id: dart | main.dart |
+| Crystal | language id: crystal | main.cr |
 | Lua | language id: lua | init.lua |
 | Luau | language id: luau | server.luau |
 | Teal | language id: teal | module.tl |
