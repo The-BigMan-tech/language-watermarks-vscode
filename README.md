@@ -66,10 +66,74 @@ When you jump between two similar languages under the same color theme (like Jav
 
 ### 4. Supported Languages & Files
 
-| Language / Target | Selector / Trigger | Example Filenames |
+| Language / Target | Language ID / File Pattern | Example Filenames |
 | :--- | :--- | :--- |
-| _Add entries here_ | `data-mode-id` or `data-uri$` | _e.g., `main.rs`, `Dockerfile`_ |
-
+| HTML5 | data-mode-id: html | index.html |
+| CSS3 | data-mode-id: css | styles.css |
+| SCSS / Sass | data-mode-id: scss, sass | styles.scss, main.sass |
+| Markdown | data-mode-id: markdown | README.md |
+| MDX | data-mode-id: mdx | docs.mdx |
+| JavaScript | data-mode-id: javascript | app.js |
+| TypeScript | data-mode-id: typescript | index.ts |
+| React | data-mode-id: javascriptreact, typescriptreact | App.jsx, App.tsx |
+| Vue | data-mode-id: vue | App.vue |
+| Svelte | data-mode-id: svelte | App.svelte |
+| Astro | data-mode-id: astro | Page.astro |
+| SolidJS | file-pattern: *.solid.jsx, *.solid.tsx | counter.solid.tsx |
+| Angular Component | file-pattern: *.component.ts | app.component.ts |
+| Python | data-mode-id: python | main.py |
+| Go | data-mode-id: go | main.go |
+| Java | data-mode-id: java | Main.java |
+| Rust | data-mode-id: rust | main.rs |
+| C | data-mode-id: c | main.c |
+| C++ | data-mode-id: cpp | main.cpp |
+| Assembly | file-pattern: *.asm, *.s, *.nasm | boot.asm, entry.s, kernel.nasm |
+| C# | data-mode-id: csharp | Program.cs |
+| PHP | data-mode-id: php | index.php |
+| Ruby | data-mode-id: ruby | app.rb |
+| GNU Bash | data-mode-id: shellscript | build.sh |
+| Kotlin | data-mode-id: kotlin | Main.kt |
+| Swift | data-mode-id: swift | ContentView.swift |
+| Dart | data-mode-id: dart | main.dart |
+| Lua | data-mode-id: lua | init.lua |
+| Luau | data-mode-id: luau | server.luau |
+| Teal | data-mode-id: teal | module.tl |
+| Gleam | data-mode-id: gleam | main.gleam |
+| R | data-mode-id: r | analysis.R |
+| Zig | data-mode-id: zig | main.zig |
+| Elixir | data-mode-id: elixir | mix.exs |
+| Scala | data-mode-id: scala | Main.scala |
+| Haskell | data-mode-id: haskell | Main.hs |
+| Clojure | data-mode-id: clojure | core.clj |
+| Perl | data-mode-id: perl | script.pl |
+| Prolog | data-mode-id: prolog | rules.pl |
+| PowerShell | data-mode-id: powershell | setup.ps1 |
+| Julia | data-mode-id: julia | script.jl |
+| Solidity | data-mode-id: solidity | Token.sol |
+| GD Script | data-mode-id: gdscript | player.gd |
+| Odin | data-mode-id: odin | main.odin |
+| Nim | data-mode-id: nim | main.nim |
+| D | file-pattern: *.d | app.d |
+| C3 | data-mode-id: c3 | main.c3 |
+| Goose | data-mode-id: goose | flow.goose |
+| SQL | data-mode-id: sql | query.sql |
+| MySQL | file-pattern: *.mysql.sql | query.mysql.sql |
+| PostgresSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
+| SQLite | file-pattern: *.sqlite.sql | local.sqlite.sql |
+| Prisma | data-mode-id: prisma | schema.prisma |
+| GraphQL | data-mode-id: graphql | schema.graphql |
+| JSON | data-mode-id: json, jsonc | data.json, settings.jsonc |
+| YAML | data-mode-id: yaml | config.yaml |
+| TOML | data-mode-id: toml | Cargo.toml |
+| Dockerfile | data-mode-id: dockerfile | Dockerfile |
+| Terraform | data-mode-id: terraform | main.tf |
+| KCL | data-mode-id: KCL | main.k |
+| Docker Compose | data-mode-id: dockercompose | compose.yaml |
+| package.json | file-pattern: */package.json | package.json |
+| tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
+| .ENV | file-pattern: */.env* | .env, .env.local |
+| Vite config files | file-pattern: */vite.config.* | vite.config.ts |
+| NextJS config files | file-pattern: */next.config.* | next.config.mjs |
 
 ## Suggestions & Issues 💬
 
