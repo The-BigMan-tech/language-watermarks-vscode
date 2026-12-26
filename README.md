@@ -26,7 +26,7 @@ Places a low-opacity icon for the active file's language in the bottom-right cor
 
 ### Why This Exists
 
-When you jump between two similar languages under the same color theme (like JavaScript and TypeScript, or C and Go), the syntax highlighting can look almost identical at a glance. This forces you to pause and creates a mental context switch every time you change tabs. `watermarks.css` adds a quiet visual cue so you immediately know which language you are working in, without changing your theme or adding extra UI chrome.
+When you jump between similar languages under the same color theme (like JavaScript and TypeScript, or C and Go), syntax highlighting can look almost identical at a glance, forcing a brief pause on every tab switch. This project adds a quiet visual cue so you immediately know which file or language you are in, without swapping themes or adding UI clutter. 
 
 ### Who It Is For
 
