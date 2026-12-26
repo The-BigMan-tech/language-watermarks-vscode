@@ -66,6 +66,8 @@ When you jump between two similar languages under the same color theme (like Jav
 
 ### 4. Supported Languages & Files
 
+This repository already did the hunt for icons, color tuning, and Base64 encoding across 60+ targets. Here is what is available:
+
 | Language / Target | Language ID / File Pattern | Example Filenames |
 | :--- | :--- | :--- |
 | HTML5 | data-mode-id: html | index.html |
