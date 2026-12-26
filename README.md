@@ -32,7 +32,6 @@ When you jump between two similar languages under the same color theme (like Jav
 
 - Maintainers working across polyglot repositories.
 - Developers who frequently juggle two or more similar programming languages.
-  
 
 ## How to Use It 🔧
 
@@ -45,23 +44,20 @@ When you jump between two similar languages under the same color theme (like Jav
 ### 2. Setup Steps
 
 1. Download `watermarks.css` from the latest [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases).
-   
 2. Add the local `file:///` path to your VS Code `settings.json`:
 
    ```json
    "vscode_custom_css.imports": [
-        "file:///path/to/language-watermarks-vscode/watermarks.css"
+     "file:///path/to/language-watermarks-vscode/watermarks.css"
    ]
    ```
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
-   
 4. Install the relevant language extensions or servers when needed. Most rules rely on language identifiers (`data-mode-id`), which require VS Code to register those IDs first.
 
 ### 3. Customization
 
 - **Variables and styling:** Edit the custom properties under `:root` in `watermarks.css`. Individual rules can also define their own overrides on top of the `:root` defaults.
-  
 - **Replacing icons:** Find the target language rule and replace the value inside `url(...)` with a Base64-encoded image string.
 
 ### 4. Supported Languages & Files
@@ -70,82 +66,82 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 
 | Language / Target | Language ID / File Pattern | Example Filenames |
 | :--- | :--- | :--- |
-| HTML5 | data-mode-id: html | index.html |
-| CSS3 | data-mode-id: css | styles.css |
-| SCSS / Sass | data-mode-id: scss, sass | styles.scss, main.sass |
-| Markdown | data-mode-id: markdown | README.md |
-| MDX | data-mode-id: mdx | docs.mdx |
-| JavaScript | data-mode-id: javascript | app.js |
-| TypeScript | data-mode-id: typescript | index.ts |
-| React | data-mode-id: javascriptreact, typescriptreact | App.jsx, App.tsx |
-| Vue | data-mode-id: vue | App.vue |
-| Svelte | data-mode-id: svelte | App.svelte |
-| Astro | data-mode-id: astro | Page.astro |
+| HTML5 | language id: html | index.html |
+| CSS3 | language id: css | styles.css |
+| SCSS / Sass | language id: scss, sass | styles.scss, main.sass |
+| Markdown | language id: markdown | README.md |
+| MDX | language id: mdx | docs.mdx |
+| JavaScript | language id: javascript | app.js |
+| TypeScript | language id: typescript | index.ts |
+| React | language id: javascriptreact, typescriptreact | App.jsx, App.tsx |
+| Vue | language id: vue | App.vue |
+| Svelte | language id: svelte | App.svelte |
+| Astro | language id: astro | Page.astro |
 | SolidJS | file-pattern: *.solid.jsx, *.solid.tsx | counter.solid.tsx |
 | Angular Component | file-pattern: *.component.ts | app.component.ts |
-| Python | data-mode-id: python | main.py |
-| Go | data-mode-id: go | main.go |
-| Java | data-mode-id: java | Main.java |
-| Rust | data-mode-id: rust | main.rs |
-| C | data-mode-id: c | main.c |
-| C++ | data-mode-id: cpp | main.cpp |
+| Python | language id: python | main.py |
+| Go | language id: go | main.go |
+| Java | language id: java | Main.java |
+| Rust | language id: rust | main.rs |
+| C | language id: c | main.c |
+| C++ | language id: cpp | main.cpp |
 | Assembly | file-pattern: *.asm, *.s, *.nasm | boot.asm, entry.s, kernel.nasm |
-| C# | data-mode-id: csharp | Program.cs |
-| PHP | data-mode-id: php | index.php |
-| Ruby | data-mode-id: ruby | app.rb |
-| GNU Bash | data-mode-id: shellscript | build.sh |
-| Kotlin | data-mode-id: kotlin | Main.kt |
-| Swift | data-mode-id: swift | ContentView.swift |
-| Dart | data-mode-id: dart | main.dart |
-| Lua | data-mode-id: lua | init.lua |
-| Luau | data-mode-id: luau | server.luau |
-| Teal | data-mode-id: teal | module.tl |
-| Gleam | data-mode-id: gleam | main.gleam |
-| R | data-mode-id: r | analysis.R |
-| Zig | data-mode-id: zig | main.zig |
-| Elixir | data-mode-id: elixir | mix.exs |
-| Scala | data-mode-id: scala | Main.scala |
-| Haskell | data-mode-id: haskell | Main.hs |
-| Clojure | data-mode-id: clojure | core.clj |
-| Perl | data-mode-id: perl | script.pl |
-| Prolog | data-mode-id: prolog | rules.pl |
-| PowerShell | data-mode-id: powershell | setup.ps1 |
-| Julia | data-mode-id: julia | script.jl |
-| Solidity | data-mode-id: solidity | Token.sol |
-| GD Script | data-mode-id: gdscript | player.gd |
-| Odin | data-mode-id: odin | main.odin |
-| Nim | data-mode-id: nim | main.nim |
+| C# | language id: csharp | Program.cs |
+| PHP | language id: php | index.php |
+| Ruby | language id: ruby | app.rb |
+| GNU Bash | language id: shellscript | build.sh |
+| Kotlin | language id: kotlin | Main.kt |
+| Swift | language id: swift | ContentView.swift |
+| Dart | language id: dart | main.dart |
+| Lua | language id: lua | init.lua |
+| Luau | language id: luau | server.luau |
+| Teal | language id: teal | module.tl |
+| Gleam | language id: gleam | main.gleam |
+| R | language id: r | analysis.R |
+| Zig | language id: zig | main.zig |
+| Elixir | language id: elixir | mix.exs |
+| Scala | language id: scala | Main.scala |
+| Haskell | language id: haskell | Main.hs |
+| Clojure | language id: clojure | core.clj |
+| Perl | language id: perl | script.pl |
+| Prolog | language id: prolog | rules.pl |
+| PowerShell | language id: powershell | setup.ps1 |
+| Julia | language id: julia | script.jl |
+| Solidity | language id: solidity | Token.sol |
+| GD Script | language id: gdscript | player.gd |
+| Odin | language id: odin | main.odin |
+| Nim | language id: nim | main.nim |
 | D | file-pattern: *.d | app.d |
-| C3 | data-mode-id: c3 | main.c3 |
-| Goose | data-mode-id: goose | flow.goose |
-| SQL | data-mode-id: sql | query.sql |
+| C3 | language id: c3 | main.c3 |
+| Goose | language id: goose | flow.goose |
+| SQL | language id: sql | query.sql |
 | MySQL | file-pattern: *.mysql.sql | query.mysql.sql |
 | PostgresSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
 | SQLite | file-pattern: *.sqlite.sql | local.sqlite.sql |
-| Prisma | data-mode-id: prisma | schema.prisma |
-| GraphQL | data-mode-id: graphql | schema.graphql |
-| JSON | data-mode-id: json, jsonc | data.json, settings.jsonc |
-| YAML | data-mode-id: yaml | config.yaml |
-| TOML | data-mode-id: toml | Cargo.toml |
-| Dockerfile | data-mode-id: dockerfile | Dockerfile |
-| Terraform | data-mode-id: terraform | main.tf |
-| KCL | data-mode-id: KCL | main.k |
-| Docker Compose | data-mode-id: dockercompose | compose.yaml |
+| Prisma | language id: prisma | schema.prisma |
+| GraphQL | language id: graphql | schema.graphql |
+| JSON | language id: json, jsonc | data.json, settings.jsonc |
+| YAML | language id: yaml | config.yaml |
+| TOML | language id: toml | Cargo.toml |
+| Dockerfile | language id: dockerfile | Dockerfile |
+| Terraform | language id: terraform | main.tf |
+| KCL | language id: KCL | main.k |
+| Docker Compose | language id: dockercompose | compose.yaml |
 | package.json | file-pattern: */package.json | package.json |
 | tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
 | .ENV | file-pattern: */.env* | .env, .env.local |
 | Vite config files | file-pattern: */vite.config.* | vite.config.ts |
 | NextJS config files | file-pattern: */next.config.* | next.config.mjs |
 
+> **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
+
 ## Suggestions & Issues 💬
 
 Pull requests are disabled to keep `watermarks.css` diffs clean and centrally reviewed.
 
 - **Request a watermark:** Leave a comment in the [watermark requests discussion](https://github.com/The-BigMan-tech/language-watermarks-vscode/discussions/1) after reading its format rules.
-  
 - **Rendering bugs:** If an icon renders incorrectly on a recent stable version of VS Code, open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) with your VS Code version and reproduction details. Issues on outdated VS Code versions or Insiders builds may be closed.
 
-
-## Credits & Disclaimer ⚖️
+## Credits & Disclaimer ©️
 
 Releasing this repository under the MIT License does not mean every embedded icon is MIT-licensed. Check the comments in `watermarks.css` for per-icon attribution details, as licenses for some icons could not be verified.
