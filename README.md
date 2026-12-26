@@ -32,7 +32,8 @@ When you jump between similar languages under the same color theme (like JavaScr
 
 - Maintainers working across polyglot repositories.
 - Developers who frequently juggle two or more similar programming languages.
-
+- Tutors who want to show which language is active without having to edit their videos.
+  
 ## How to Use It 🔧
 
 ### 1. Prerequisites
