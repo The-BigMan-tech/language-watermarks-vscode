@@ -142,6 +142,6 @@ Pull requests are disabled to keep `watermarks.css` diffs clean and centrally re
 - **Request a watermark:** Leave a comment in the [watermark requests discussion](https://github.com/The-BigMan-tech/language-watermarks-vscode/discussions/1) after reading its format rules.
 - **Rendering bugs:** If an icon renders incorrectly on a recent stable version of VS Code, open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) with your VS Code version and reproduction details. Issues on outdated VS Code versions or Insiders builds may be closed.
 
-## Credits & Disclaimer ©️
+## Credits & Disclaimer ⚠️
 
-Releasing this repository under the MIT License does not mean every embedded icon is MIT-licensed. Check the comments in `watermarks.css` for per-icon attribution details, as licenses for some icons could not be verified.
+Releasing this repository under the MIT License does not mean every embedded icon is covered by MIT. Check the comments in `watermarks.css` for per-target attribution, license notes, and modifications; treat entries with unverified or restrictive licenses as local/personal-use only and verify terms before redistributing, and note that this repository does not have any official endorsement from the sources of the icons.
