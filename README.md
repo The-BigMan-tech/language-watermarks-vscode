@@ -62,7 +62,7 @@ When you jump between two similar languages under the same color theme (like Jav
 
 ### 4. Supported Languages & Files
 
-This repository already did the hunt for icons, color tuning, and Base64 encoding across 60+ targets. Here is what is available:
+This repository already did the hunt for icons, color tuning, and Base64 encoding across 80+ targets. Here is what is available:
 
 | Language / Target | Language ID / File Pattern | Example Filenames |
 | :--- | :--- | :--- |
@@ -132,12 +132,30 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | .ENV | file-pattern: */.env* | .env, .env.local |
 | Vite config files | file-pattern: */vite.config.* | vite.config.ts |
 | NextJS config files | file-pattern: */next.config.* | next.config.mjs |
+| XML | language id: xml | config.xml |
+| CSV | language id: csv | data.csv |
+| TSV | language id: tsv | data.tsv |
+| INI | language id: ini | config.ini |
+| Properties | language id: properties | app.properties |
+| .gitignore | file-pattern: */.gitignore | .gitignore |
+| SVG | file-pattern: *.svg | icon.svg |
+| Makefile | language id: makefile | Makefile |
+| CMake | language id: cmake | CMakeLists.txt |
+| Mojo | language id: mojo | main.mojo |
+| OCaml | language id: ocaml | main.ml |
+| Erlang | language id: erlang | server.erl |
+| ESLint config files | file-pattern: */eslint.config.* | eslint.config.mjs |
+| CODEOWNERS file | file-pattern: *CODEOWNERS* | CODEOWNERS |
+| Nix | language id: nix | flake.nix |
+| MongoDB Playground | file-pattern: *.mongodb.js | query.mongodb.js |
+| pyproject.toml | file-pattern: */pyproject.toml | pyproject.toml |
+| go.mod | file-pattern: */go.mod | go.mod |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
 ## Suggestions & Issues 💬
 
-Pull requests are disabled to keep `watermarks.css` diffs clean and centrally reviewed.
+Pull requests are disabled to keep `watermarks.css` diffs clean.
 
 - **Request a watermark:** Leave a comment in the [watermark requests discussion](https://github.com/The-BigMan-tech/language-watermarks-vscode/discussions/1) after reading its format rules.
 - **Rendering bugs:** If an icon renders incorrectly on a recent stable version of VS Code, open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) with your VS Code version and reproduction details. Issues on outdated VS Code versions or Insiders builds may be closed.
