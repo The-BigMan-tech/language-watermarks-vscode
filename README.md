@@ -6,17 +6,17 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 
 ## Table of Contents 📑
 
-- [Introduction](#introduction)
+- [Introduction](#introduction-)
   - [What It Does](#what-it-does)
   - [Why This Exists](#why-this-exists)
   - [Who It Is For](#who-it-is-for)
-- [How to Use It](#how-to-use-it)
+- [How to Use It](#how-to-use-it-)
   - [1. Prerequisites](#1-prerequisites)
   - [2. Setup Steps](#2-setup-steps)
   - [3. Customization](#3-customization)
   - [4. Supported Languages & Files](#4-supported-languages--files)
-- [Suggestions & Issues](#suggestions--issues)
-- [Credits & Disclaimer](#credits--disclaimer)
+- [Suggestions & Issues](#suggestions--issues-)
+- [Credits & Disclaimer](#credits--disclaimer-️)
 
 ## Introduction 📖
 
