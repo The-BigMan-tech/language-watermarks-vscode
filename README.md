@@ -44,7 +44,7 @@ When you jump between similar languages under the same color theme (like JavaScr
 
 ### 2. Setup Steps
 
-1. Download `watermarks.css` from the latest [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases).
+1. Download the source code from the latest [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases), extract it, and pull out the `watermarks.css` file.
 2. Add the local `file:///` path to your VS Code `settings.json`:
 
    ```json
