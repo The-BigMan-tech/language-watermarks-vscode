@@ -166,6 +166,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 93 | Log | language id: log | app.log, debug.log |
 | 94 | Haxe | language id: haxe | Main.hx |
 | 95 | Elm | language id: elm | Main.elm |
+| 96 | Gradle | file-pattern: */build.gradle, */build.gradle.kts, */settings.gradle, */settings.gradle.kts | build.gradle.kts |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
