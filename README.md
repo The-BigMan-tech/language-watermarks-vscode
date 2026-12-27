@@ -67,93 +67,96 @@ When you jump between similar languages under the same color theme (like JavaScr
 
 This repository already did the hunt for icons, color tuning, and Base64 encoding across 80+ targets. Here is what is available:
 
-| Language / Target | Language ID / File Pattern | Example Filenames |
-| :--- | :--- | :--- |
-| HTML5 | language id: html | index.html |
-| CSS3 | language id: css | styles.css |
-| SCSS / Sass | language id: scss, sass | styles.scss, main.sass |
-| Markdown | language id: markdown | README.md |
-| MDX | language id: mdx | docs.mdx |
-| JavaScript | language id: javascript | app.js |
-| TypeScript | language id: typescript | index.ts |
-| React | language id: javascriptreact, typescriptreact | App.jsx, App.tsx |
-| Vue | language id: vue | App.vue |
-| Svelte | language id: svelte | App.svelte |
-| Astro | language id: astro | Page.astro |
-| SolidJS | file-pattern: *.solid.jsx, *.solid.tsx | counter.solid.tsx |
-| Angular Component | file-pattern: *.component.ts | app.component.ts |
-| Python | language id: python | main.py |
-| Go | language id: go | main.go |
-| Java | language id: java | Main.java |
-| Rust | language id: rust | main.rs |
-| C | language id: c | main.c |
-| C++ | language id: cpp | main.cpp |
-| Assembly | file-pattern: *.asm, *.s, *.nasm | boot.asm, entry.s, kernel.nasm |
-| C# | language id: csharp | Program.cs |
-| PHP | language id: php | index.php |
-| Ruby | language id: ruby | app.rb |
-| GNU Bash | language id: shellscript | build.sh |
-| Kotlin | language id: kotlin | Main.kt |
-| Swift | language id: swift | ContentView.swift |
-| Dart | language id: dart | main.dart |
-| Crystal | language id: crystal | main.cr |
-| Lua | language id: lua | init.lua |
-| Luau | language id: luau | server.luau |
-| Teal | language id: teal | module.tl |
-| Gleam | language id: gleam | main.gleam |
-| R | language id: r | analysis.R |
-| Zig | language id: zig | main.zig |
-| Elixir | language id: elixir | mix.exs |
-| Scala | language id: scala | Main.scala |
-| Haskell | language id: haskell | Main.hs |
-| Clojure | language id: clojure | core.clj |
-| Perl | language id: perl | script.pl |
-| Prolog | language id: prolog | rules.pl |
-| PowerShell | language id: powershell | setup.ps1 |
-| Julia | language id: julia | script.jl |
-| Solidity | language id: solidity | Token.sol |
-| GD Script | language id: gdscript | player.gd |
-| Odin | language id: odin | main.odin |
-| Nim | language id: nim | main.nim |
-| D | file-pattern: *.d | app.d |
-| C3 | language id: c3 | main.c3 |
-| Goose | language id: goose | flow.goose |
-| SQL | language id: sql | query.sql |
-| MySQL | file-pattern: *.mysql.sql | query.mysql.sql |
-| PostgresSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
-| SQLite | file-pattern: *.sqlite.sql | local.sqlite.sql |
-| Prisma | language id: prisma | schema.prisma |
-| GraphQL | language id: graphql | schema.graphql |
-| JSON | language id: json, jsonc | data.json, settings.jsonc |
-| YAML | language id: yaml | config.yaml |
-| TOML | language id: toml | Cargo.toml |
-| Dockerfile | language id: dockerfile | Dockerfile |
-| Terraform | language id: terraform | main.tf |
-| KCL | language id: KCL | main.k |
-| Docker Compose | language id: dockercompose | compose.yaml |
-| package.json | file-pattern: */package.json | package.json |
-| tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
-| .ENV | file-pattern: */.env* | .env, .env.local |
-| Vite config files | file-pattern: */vite.config.* | vite.config.ts |
-| NextJS config files | file-pattern: */next.config.* | next.config.mjs |
-| XML | language id: xml | config.xml |
-| CSV | language id: csv | data.csv |
-| TSV | language id: tsv | data.tsv |
-| INI | language id: ini | config.ini |
-| Properties | language id: properties | app.properties |
-| .gitignore | file-pattern: */.gitignore | .gitignore |
-| SVG | file-pattern: *.svg | icon.svg |
-| Makefile | language id: makefile | Makefile |
-| CMake | language id: cmake | CMakeLists.txt |
-| Mojo | language id: mojo | main.mojo |
-| OCaml | language id: ocaml | main.ml |
-| Erlang | language id: erlang | server.erl |
-| ESLint config files | file-pattern: */eslint.config.* | eslint.config.mjs |
-| CODEOWNERS file | file-pattern: *CODEOWNERS* | CODEOWNERS |
-| Nix | language id: nix | flake.nix |
-| MongoDB Playground | file-pattern: *.mongodb.js | query.mongodb.js |
-| pyproject.toml | file-pattern: */pyproject.toml | pyproject.toml |
-| go.mod | file-pattern: */go.mod | go.mod |
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| :--- | :--- | :--- | :--- |
+| 1 | HTML5 | language id: html | index.html |
+| 2 | CSS3 | language id: css | styles.css |
+| 3 | SCSS / Sass | language id: scss, sass | styles.scss, main.sass |
+| 4 | Markdown | language id: markdown | README.md |
+| 5 | MDX | language id: mdx | docs.mdx |
+| 6 | JavaScript | language id: javascript | app.js |
+| 7 | TypeScript | language id: typescript | index.ts |
+| 8 | React | language id: javascriptreact, typescriptreact | App.jsx, App.tsx |
+| 9 | Vue | language id: vue | App.vue |
+| 10 | Svelte | language id: svelte | App.svelte |
+| 11 | Astro | language id: astro | Page.astro |
+| 12 | SolidJS | file-pattern: *.solid.jsx, *.solid.tsx | counter.solid.tsx |
+| 13 | Angular Component | file-pattern: *.component.ts | app.component.ts |
+| 14 | Python | language id: python | main.py |
+| 15 | Go | language id: go | main.go |
+| 16 | Java | language id: java | Main.java |
+| 17 | Rust | language id: rust | main.rs |
+| 18 | C | language id: c | main.c |
+| 19 | C++ | language id: cpp | main.cpp |
+| 20 | Assembly | file-pattern: *.asm, *.s, *.nasm | boot.asm, entry.s, kernel.nasm |
+| 21 | C# | language id: csharp | Program.cs |
+| 22 | PHP | language id: php | index.php |
+| 23 | Ruby | language id: ruby | app.rb |
+| 24 | GNU Bash | language id: shellscript | build.sh |
+| 25 | Kotlin | language id: kotlin | Main.kt |
+| 26 | Swift | language id: swift | ContentView.swift |
+| 27 | Dart | language id: dart | main.dart |
+| 28 | Crystal | language id: crystal | main.cr |
+| 29 | Lua | language id: lua | init.lua |
+| 30 | Luau | language id: luau | server.luau |
+| 31 | Teal | language id: teal | module.tl |
+| 32 | Gleam | language id: gleam | main.gleam |
+| 33 | R | language id: r | analysis.R |
+| 34 | Zig | language id: zig | main.zig |
+| 35 | Elixir | language id: elixir | mix.exs |
+| 36 | Scala | language id: scala | Main.scala |
+| 37 | Haskell | language id: haskell | Main.hs |
+| 38 | Clojure | language id: clojure | core.clj |
+| 39 | Perl | language id: perl | script.pl |
+| 40 | Prolog | language id: prolog | rules.pl |
+| 41 | PowerShell | language id: powershell | setup.ps1 |
+| 42 | Julia | language id: julia | script.jl |
+| 43 | Solidity | language id: solidity | Token.sol |
+| 44 | GD Script | language id: gdscript | player.gd |
+| 45 | Odin | language id: odin | main.odin |
+| 46 | Nim | language id: nim | main.nim |
+| 47 | D | file-pattern: *.d | app.d |
+| 48 | C3 | language id: c3 | main.c3 |
+| 49 | Goose | language id: goose | flow.goose |
+| 50 | SQL | language id: sql | query.sql |
+| 51 | MySQL | file-pattern: *.mysql.sql | query.mysql.sql |
+| 52 | PostgresSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
+| 53 | SQLite | file-pattern: *.sqlite.sql | local.sqlite.sql |
+| 54 | Prisma | language id: prisma | schema.prisma |
+| 55 | GraphQL | language id: graphql | schema.graphql |
+| 56 | JSON | language id: json, jsonc | data.json, settings.jsonc |
+| 57 | YAML | language id: yaml | config.yaml |
+| 58 | TOML | language id: toml | Cargo.toml |
+| 59 | Dockerfile | language id: dockerfile | Dockerfile |
+| 60 | Terraform | language id: terraform | main.tf |
+| 61 | KCL | language id: KCL | main.k |
+| 62 | Docker Compose | language id: dockercompose | compose.yaml |
+| 63 | package.json | file-pattern: */package.json | package.json |
+| 64 | tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
+| 65 | .ENV | file-pattern: */.env* | .env, .env.local |
+| 66 | Vite config files | file-pattern: */vite.config.* | vite.config.ts |
+| 67 | NextJS config files | file-pattern: */next.config.* | next.config.mjs |
+| 68 | XML | language id: xml | config.xml |
+| 69 | CSV | language id: csv | data.csv |
+| 70 | TSV | language id: tsv | data.tsv |
+| 71 | INI | language id: ini | config.ini |
+| 72 | Properties | language id: properties | app.properties |
+| 73 | .gitignore | file-pattern: */.gitignore | .gitignore |
+| 74 | SVG | file-pattern: *.svg | icon.svg |
+| 75 | Makefile | language id: makefile | Makefile |
+| 76 | CMake | language id: cmake | CMakeLists.txt |
+| 77 | Mojo | language id: mojo | main.mojo |
+| 78 | OCaml | language id: ocaml | main.ml |
+| 79 | Erlang | language id: erlang | server.erl |
+| 80 | ESLint config files | file-pattern: */eslint.config.* | eslint.config.mjs |
+| 81 | CODEOWNERS file | file-pattern: *CODEOWNERS* | CODEOWNERS |
+| 82 | Nix | language id: nix | flake.nix |
+| 83 | MongoDB Playground | file-pattern: *.mongodb.js | query.mongodb.js |
+| 84 | pyproject.toml | file-pattern: */pyproject.toml | pyproject.toml |
+| 85 | go.mod | file-pattern: */go.mod | go.mod |
+| 86 | CLAUDE.md | file-pattern: */CLAUDE.md | CLAUDE.md |
+| 87 | AGENTS.md | file-pattern: */AGENTS.md | AGENTS.md |
+| 88 | LICENSE | file-pattern: */LICENSE, */LICENSE.txt, */LICENSE.md | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
