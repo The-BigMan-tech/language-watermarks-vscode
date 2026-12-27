@@ -45,7 +45,7 @@ When you jump between similar languages under the same color theme (like JavaScr
 
 ### 2. Setup Steps
 
-1. Download the source code from the latest [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases), extract it, and pull out the `watermarks.css` file.
+1. Go to a [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases) and download the `watermarks.css` asset. If it isn't attached to that release, download the source archive, extract it, and pull out `watermarks.css`.
    
 2. Add the local `file:///` path to your VS Code `settings.json`:
 
@@ -67,7 +67,7 @@ When you jump between similar languages under the same color theme (like JavaScr
 
 ### 4. Supported Languages & Files
 
-This repository already did the hunt for icons, color tuning, and Base64 encoding across 80+ targets. Here is what is available:
+This repository already did the hunt for icons, color tuning, and Base64 encoding across 90+ targets. Here is what is available:
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | :--- | :--- | :--- | :--- |
@@ -159,7 +159,13 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 86 | CLAUDE.md | file-pattern: */CLAUDE.md | CLAUDE.md |
 | 87 | AGENTS.md | file-pattern: */AGENTS.md | AGENTS.md |
 | 88 | LICENSE | file-pattern: */LICENSE, */LICENSE.txt, */LICENSE.md | LICENSE.md |
-| 89 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | `.github/workflows/ci.yml`, `.github/dependabot.yml` |
+| 89 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | `.github/
+| 90 | Groovy | language id: groovy | Jenkinsfile, *.groovy |
+| 91 | LaTeX | language id: latex | main.tex |
+| 92 | CUDA C++ | language id: cuda-cpp | kernel.cu, *.cuh |
+| 93 | Log | language id: log | app.log, debug.log |
+| 94 | Haxe | language id: haxe | Main.hx |
+| 95 | Elm | language id: elm | Main.elm |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
