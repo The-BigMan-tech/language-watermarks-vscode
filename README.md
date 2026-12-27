@@ -45,6 +45,7 @@ When you jump between similar languages under the same color theme (like JavaScr
 ### 2. Setup Steps
 
 1. Download the source code from the latest [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases), extract it, and pull out the `watermarks.css` file.
+   
 2. Add the local `file:///` path to your VS Code `settings.json`:
 
    ```json
@@ -54,8 +55,9 @@ When you jump between similar languages under the same color theme (like JavaScr
    ```
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
-4. Install the relevant language extensions or servers when needed. Most rules rely on language identifiers (`data-mode-id`), which require VS Code to register those IDs first.
-
+   
+4. `watermarks.css` matches your active file by language ID (`data-mode-id`) or file pattern (`data-uri`). If a rule in the [table](#4-supported-languages--files) uses a language ID and VS Code has not registered it yet, install the relevant language extension or server.
+   
 ### 3. Customization
 
 - **Variables and styling:** Edit the custom properties under `:root` in `watermarks.css`. Individual rules can also define their own overrides on top of the `:root` defaults.
