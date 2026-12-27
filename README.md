@@ -158,6 +158,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 86 | CLAUDE.md | file-pattern: */CLAUDE.md | CLAUDE.md |
 | 87 | AGENTS.md | file-pattern: */AGENTS.md | AGENTS.md |
 | 88 | LICENSE | file-pattern: */LICENSE, */LICENSE.txt, */LICENSE.md | LICENSE.md |
+| 89 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | `.github/workflows/ci.yml`, `.github/dependabot.yml` |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
