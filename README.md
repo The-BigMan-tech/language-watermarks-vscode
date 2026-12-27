@@ -110,7 +110,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 37 | Haskell | language id: haskell | Main.hs |
 | 38 | Clojure | language id: clojure | core.clj |
 | 39 | Perl | language id: perl | script.pl |
-| 40 | Prolog | language id: prolog | rules.pl |
+| 40 | Prolog | language id: prolog | rules.pro |
 | 41 | PowerShell | language id: powershell | setup.ps1 |
 | 42 | Julia | language id: julia | script.jl |
 | 43 | Solidity | language id: solidity | Token.sol |
@@ -122,7 +122,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 49 | Goose | language id: goose | flow.goose |
 | 50 | SQL | language id: sql | query.sql |
 | 51 | MySQL | file-pattern: *.mysql.sql | query.mysql.sql |
-| 52 | PostgresSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
+| 52 | PostgreSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
 | 53 | SQLite | file-pattern: *.sqlite.sql | local.sqlite.sql |
 | 54 | Prisma | language id: prisma | schema.prisma |
 | 55 | GraphQL | language id: graphql | schema.graphql |
@@ -131,7 +131,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 58 | TOML | language id: toml | Cargo.toml |
 | 59 | Dockerfile | language id: dockerfile | Dockerfile |
 | 60 | Terraform | language id: terraform | main.tf |
-| 61 | KCL | language id: KCL | main.k |
+| 61 | KCL(Kusion Configuration Language) | language id: KCL | main.k |
 | 62 | Docker Compose | language id: dockercompose | compose.yaml |
 | 63 | package.json | file-pattern: */package.json | package.json |
 | 64 | tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
