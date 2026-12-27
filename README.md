@@ -82,15 +82,15 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 9 | Vue | language id: vue | App.vue |
 | 10 | Svelte | language id: svelte | App.svelte |
 | 11 | Astro | language id: astro | Page.astro |
-| 12 | SolidJS | file-pattern: *.solid.jsx, *.solid.tsx | counter.solid.tsx |
-| 13 | Angular Component | file-pattern: *.component.ts | app.component.ts |
+| 12 | SolidJS | file-pattern: `*.solid.jsx`, `*.solid.tsx` | counter.solid.tsx |
+| 13 | Angular Component | file-pattern: `*.component.ts` | app.component.ts |
 | 14 | Python | language id: python | main.py |
 | 15 | Go | language id: go | main.go |
 | 16 | Java | language id: java | Main.java |
 | 17 | Rust | language id: rust | main.rs |
 | 18 | C | language id: c | main.c |
 | 19 | C++ | language id: cpp | main.cpp |
-| 20 | Assembly | file-pattern: *.asm, *.s, *.nasm | boot.asm, entry.s, kernel.nasm |
+| 20 | Assembly | file-pattern: `*.asm`, `*.s`, `*.nasm` | boot.asm, entry.s, kernel.nasm |
 | 21 | C# | language id: csharp | Program.cs |
 | 22 | PHP | language id: php | index.php |
 | 23 | Ruby | language id: ruby | app.rb |
@@ -117,13 +117,13 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 44 | GD Script | language id: gdscript | player.gd |
 | 45 | Odin | language id: odin | main.odin |
 | 46 | Nim | language id: nim | main.nim |
-| 47 | D | file-pattern: *.d | app.d |
+| 47 | D | file-pattern: `*.d` | app.d |
 | 48 | C3 | language id: c3 | main.c3 |
 | 49 | Goose | language id: goose | flow.goose |
 | 50 | SQL | language id: sql | query.sql |
-| 51 | MySQL | file-pattern: *.mysql.sql | query.mysql.sql |
-| 52 | PostgreSQL | file-pattern: *.pg.sql, *.pgsql.sql | schema.pg.sql, seed.pgsql.sql |
-| 53 | SQLite | file-pattern: *.sqlite.sql | local.sqlite.sql |
+| 51 | MySQL | file-pattern: `*.mysql.sql` | query.mysql.sql |
+| 52 | PostgreSQL | file-pattern: `*.pg.sql`, `*.pgsql.sql` | schema.pg.sql, seed.pgsql.sql |
+| 53 | SQLite | file-pattern: `*.sqlite.sql` | local.sqlite.sql |
 | 54 | Prisma | language id: prisma | schema.prisma |
 | 55 | GraphQL | language id: graphql | schema.graphql |
 | 56 | JSON | language id: json, jsonc | data.json, settings.jsonc |
@@ -131,42 +131,42 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 58 | TOML | language id: toml | Cargo.toml |
 | 59 | Dockerfile | language id: dockerfile | Dockerfile |
 | 60 | Terraform | language id: terraform | main.tf |
-| 61 | KCL(Kusion Configuration Language) | language id: KCL | main.k |
+| 61 | KCL (Kusion Configuration Language) | language id: KCL | main.k |
 | 62 | Docker Compose | language id: dockercompose | compose.yaml |
-| 63 | package.json | file-pattern: */package.json | package.json |
-| 64 | tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
+| 63 | package.json | file-pattern: `*/package.json` | package.json |
+| 64 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
 | 65 | .ENV | language id: dotenv | .env |
-| 66 | Vite config files | file-pattern: */vite.config.* | vite.config.ts |
-| 67 | NextJS config files | file-pattern: */next.config.* | next.config.mjs |
+| 66 | Vite config files | file-pattern: `*/vite.config.*` | vite.config.ts |
+| 67 | NextJS config files | file-pattern: `*/next.config.*` | next.config.mjs |
 | 68 | XML | language id: xml | config.xml |
 | 69 | CSV | language id: csv | data.csv |
 | 70 | TSV | language id: tsv | data.tsv |
 | 71 | INI | language id: ini | config.ini |
 | 72 | Properties | language id: properties | app.properties |
-| 73 | .gitignore | file-pattern: */.gitignore | .gitignore |
-| 74 | SVG | file-pattern: *.svg | icon.svg |
+| 73 | .gitignore | file-pattern: `*/.gitignore` | .gitignore |
+| 74 | SVG | file-pattern: `*.svg` | icon.svg |
 | 75 | Makefile | language id: makefile | Makefile |
 | 76 | CMake | language id: cmake | CMakeLists.txt |
 | 77 | Mojo | language id: mojo | main.mojo |
 | 78 | OCaml | language id: ocaml | main.ml |
 | 79 | Erlang | language id: erlang | server.erl |
-| 80 | ESLint config files | file-pattern: */eslint.config.* | eslint.config.mjs |
-| 81 | CODEOWNERS file | file-pattern: *CODEOWNERS* | CODEOWNERS |
+| 80 | ESLint config files | file-pattern: `*/eslint.config.*` | eslint.config.mjs |
+| 81 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
 | 82 | Nix | language id: nix | flake.nix |
-| 83 | MongoDB Playground | file-pattern: *.mongodb.js | query.mongodb.js |
-| 84 | pyproject.toml | file-pattern: */pyproject.toml | pyproject.toml |
-| 85 | go.mod | file-pattern: */go.mod | go.mod |
-| 86 | CLAUDE.md | file-pattern: */CLAUDE.md | CLAUDE.md |
-| 87 | AGENTS.md | file-pattern: */AGENTS.md | AGENTS.md |
-| 88 | LICENSE | file-pattern: */LICENSE, */LICENSE.txt, */LICENSE.md | LICENSE.md |
-| 89 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | `.github/
+| 83 | MongoDB Playground | file-pattern: `*.mongodb.js` | query.mongodb.js |
+| 84 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 85 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 86 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 87 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 88 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 89 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml | 
 | 90 | Groovy | language id: groovy | Jenkinsfile, *.groovy |
 | 91 | LaTeX | language id: latex | main.tex |
 | 92 | CUDA C++ | language id: cuda-cpp | kernel.cu, *.cuh |
 | 93 | Log | language id: log | app.log, debug.log |
 | 94 | Haxe | language id: haxe | Main.hx |
 | 95 | Elm | language id: elm | Main.elm |
-| 96 | Gradle | file-pattern: */build.gradle, */build.gradle.kts, */settings.gradle, */settings.gradle.kts | build.gradle.kts |
+| 96 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
