@@ -134,7 +134,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 62 | Docker Compose | language id: dockercompose | compose.yaml |
 | 63 | package.json | file-pattern: */package.json | package.json |
 | 64 | tsconfig.json | file-pattern: */tsconfig.json | tsconfig.json |
-| 65 | .ENV | file-pattern: */.env* | .env, .env.local |
+| 65 | .ENV | language id: dotenv | .env |
 | 66 | Vite config files | file-pattern: */vite.config.* | vite.config.ts |
 | 67 | NextJS config files | file-pattern: */next.config.* | next.config.mjs |
 | 68 | XML | language id: xml | config.xml |
