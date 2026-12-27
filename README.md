@@ -172,10 +172,11 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 
 ## Suggestions & Issues 💬
 
-Pull requests are disabled to keep `watermarks.css` diffs clean.
-
 - **Request a watermark:** Leave a comment in the [watermark requests discussion](https://github.com/The-BigMan-tech/language-watermarks-vscode/discussions/1) after reading its format rules.
+
 - **Rendering bugs:** If an icon renders incorrectly on a recent stable version of VS Code, open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) with your VS Code version and reproduction details. Issues on outdated VS Code versions or Insiders builds may be closed.
+
+> **Note:** Pull requests are disabled so icon attribution and licensing details can be handled directly by the maintainer.
 
 ## Credits & Disclaimer ⚠️
 
