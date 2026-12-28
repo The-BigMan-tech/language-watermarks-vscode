@@ -59,7 +59,7 @@ When you jump between similar languages under the same color theme, like JavaScr
    
 4. `watermarks.css` matches your active file by language ID (`data-mode-id`) or file pattern (`data-uri`). If a rule in the [table](#4-supported-languages--files) uses a language ID and VS Code has not registered it yet, install the relevant language extension or server.
    
-> **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling auto-hide, or increasing the right offset in `watermarks.css`.
+> **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
 
 ### 3. Customization
 
