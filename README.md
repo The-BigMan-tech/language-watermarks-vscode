@@ -69,7 +69,7 @@ When you jump between similar languages under the same color theme (like JavaScr
 
 This repository already did the hunt for icons, color tuning, and Base64 encoding across 90+ targets. Here is what is available:
 
-#### Web, Frontend & Markup
+#### Frontend & Markup
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
@@ -87,32 +87,32 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 12 | SolidJS | file-pattern: `*.solid.jsx`, `*.solid.tsx` | counter.solid.tsx |
 | 13 | Angular Component | file-pattern: `*.component.ts` | app.component.ts |
 | 14 | SVG | file-pattern: `*.svg` | icon.svg |
-| 15 | LaTeX | language id: latex | main.tex |
 
-#### Systems, Compiled & Low-Level Languages
-
-| # | Language / Target | Language ID / File Pattern | Example Filenames |
-| --- | --- | --- | --- |
-| 16 | Go | language id: go | main.go |
-| 17 | Rust | language id: rust | main.rs |
-| 18 | C | language id: c | main.c |
-| 19 | C++ | language id: cpp | main.cpp |
-| 20 | Assembly | file-pattern: `*.asm`, `*.s`, `*.nasm` | boot.asm, entry.s, kernel.nasm |
-| 21 | C# | language id: csharp | Program.cs |
-| 22 | Swift | language id: swift | ContentView.swift |
-| 23 | Crystal | language id: crystal | main.cr |
-| 24 | Zig | language id: zig | main.zig |
-| 25 | Odin | language id: odin | main.odin |
-| 26 | Nim | language id: nim | main.nim |
-| 27 | D | file-pattern: `*.d` | app.d |
-| 28 | C3 | language id: c3 | main.c3 |
-| 29 | Mojo | language id: mojo | main.mojo |
-| 30 | CUDA C++ | language id: cuda-cpp | kernel.cu, *.cuh |
-
-#### General-Purpose, Scripting & App Languages
+#### Compiled & Low-Level Languages
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
+| 15 | Go | language id: go | main.go |
+| 16 | Rust | language id: rust | main.rs |
+| 17 | C | language id: c | main.c |
+| 18 | C++ | language id: cpp | main.cpp |
+| 19 | Assembly | file-pattern: `*.asm`, `*.s`, `*.nasm` | boot.asm, entry.s, kernel.nasm |
+| 20 | Swift | language id: swift | ContentView.swift |
+| 21 | Crystal | language id: crystal | main.cr |
+| 22 | Zig | language id: zig | main.zig |
+| 23 | Odin | language id: odin | main.odin |
+| 24 | Nim | language id: nim | main.nim |
+| 25 | D | file-pattern: `*.d` | app.d |
+| 26 | C3 | language id: c3 | main.c3 |
+| 27 | Mojo | language id: mojo | main.mojo |
+| 28 | CUDA C++ | language id: cuda-cpp | kernel.cu, *.cuh |
+| 29 | Goose | language id: goose | flow.goose |
+
+#### General-Purpose & Scripting Languages
+
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| --- | --- | --- | --- |
+| 30 | C# | language id: csharp | Program.cs |
 | 31 | Python | language id: python | main.py |
 | 32 | Java | language id: java | Main.java |
 | 33 | PHP | language id: php | index.php |
@@ -126,84 +126,99 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 41 | Perl | language id: perl | script.pl |
 | 42 | Julia | language id: julia | script.jl |
 | 43 | Groovy | language id: groovy | Jenkinsfile, *.groovy |
-| 44 | Haxe | language id: haxe | Main.hx |
+| 54 | Haxe | language id: haxe | Main.hx |
 
-#### Functional, Logic, Web3 & Game Languages
+#### Functional & Declarative Languages
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 45 | Gleam | language id: gleam | main.gleam |
-| 46 | Elixir | language id: elixir | mix.exs |
-| 47 | Scala | language id: scala | Main.scala |
-| 48 | Haskell | language id: haskell | Main.hs |
-| 49 | Clojure | language id: clojure | core.clj |
-| 50 | Prolog | language id: prolog | rules.pro (map `.pro` to `prolog` via `files.associations`; `.pl` defaults to `perl`) |
-| 51 | Solidity | language id: solidity | Token.sol |
-| 52 | GD Script | language id: gdscript | player.gd |
-| 53 | Goose | language id: goose | flow.goose |
-| 54 | OCaml | language id: ocaml | main.ml |
-| 55 | Erlang | language id: erlang | server.erl |
-| 56 | Elm | language id: elm | Main.elm |
+| 44 | Gleam | language id: gleam | main.gleam |
+| 45 | Elixir | language id: elixir | mix.exs |
+| 46 | Scala | language id: scala | Main.scala |
+| 47 | Haskell | language id: haskell | Main.hs |
+| 48 | Clojure | language id: clojure | core.clj |
+| 49 | OCaml | language id: ocaml | main.ml |
+| 50 | Erlang | language id: erlang | server.erl |
+| 51 | Elm | language id: elm | Main.elm |
+| 95 | Prolog | language id: prolog | rules.pro (map `.pro` to `prolog` via `files.associations`; `.pl` defaults to `perl`) |
+
+#### Shells
+
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| --- | --- | --- | --- |
+| 52 | GNU Bash | language id: shellscript | build.sh |
+| 53 | PowerShell | language id: powershell | setup.ps1 |
+
+#### Domain-specific Languages
+
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| --- | --- | --- | --- |
+| 55 | GD Script | language id: gdscript | player.gd |
+| 94 | Solidity | language id: solidity | Token.sol |
 
 #### Databases & Query Languages
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 57 | SQL | language id: sql | query.sql |
-| 58 | MySQL | file-pattern: `*.mysql.sql` | query.mysql.sql |
-| 59 | PostgreSQL | file-pattern: `*.pg.sql`, `*.pgsql.sql` | schema.pg.sql, seed.pgsql.sql |
-| 60 | SQLite | file-pattern: `*.sqlite.sql` | local.sqlite.sql |
-| 61 | Prisma | language id: prisma | schema.prisma |
-| 62 | GraphQL | language id: graphql | schema.graphql |
-| 63 | MongoDB Playground | file-pattern: `*.mongodb.js` | query.mongodb.js |
+| 56 | SQL | language id: sql | query.sql |
+| 57 | MySQL | file-pattern: `*.mysql.sql` | query.mysql.sql |
+| 58 | PostgreSQL | file-pattern: `*.pg.sql`, `*.pgsql.sql` | schema.pg.sql, seed.pgsql.sql |
+| 59 | SQLite | file-pattern: `*.sqlite.sql` | local.sqlite.sql |
+| 60 | Prisma | language id: prisma | schema.prisma |
+| 61 | GraphQL | language id: graphql | schema.graphql |
+| 62 | MongoDB Playground | file-pattern: `*.mongodb.js` | query.mongodb.js |
 
-#### Data Formats, Shell & Logs
-
-| # | Language / Target | Language ID / File Pattern | Example Filenames |
-| --- | --- | --- | --- |
-| 64 | GNU Bash | language id: shellscript | build.sh |
-| 65 | PowerShell | language id: powershell | setup.ps1 |
-| 66 | JSON | language id: json, jsonc | data.json, settings.jsonc |
-| 67 | YAML | language id: yaml | config.yaml |
-| 68 | TOML | language id: toml | Cargo.toml |
-| 69 | XML | language id: xml | config.xml |
-| 70 | CSV | language id: csv | data.csv |
-| 71 | TSV | language id: tsv | data.tsv |
-| 72 | INI | language id: ini | config.ini |
-| 73 | Properties | language id: properties | app.properties |
-| 74 | Log | language id: log | app.log, debug.log |
-
-#### Infrastructure, Build Systems & Tooling Configs
+#### Data Formats, Typesetting & Text based files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 75 | Dockerfile | language id: dockerfile | Dockerfile |
-| 76 | Terraform | language id: terraform | main.tf |
-| 77 | KCL (Kusion Configuration Language) | language id: KCL | main.k |
-| 78 | Docker Compose | language id: dockercompose | compose.yaml |
-| 79 | .ENV | language id: dotenv | .env |
-| 80 | Vite config files | file-pattern: `*/vite.config.*` | vite.config.ts |
-| 81 | NextJS config files | file-pattern: `*/next.config.*` | next.config.mjs |
-| 82 | .gitignore | file-pattern: `*/.gitignore` | .gitignore |
-| 83 | Makefile | language id: makefile | Makefile |
-| 84 | CMake | language id: cmake | CMakeLists.txt |
-| 85 | ESLint config files | file-pattern: `*/eslint.config.*`, `*/.eslintrc*` | eslint.config.mjs, .eslintrc |
-| 86 | Nix | language id: nix | flake.nix |
-| 87 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml |
-| 88 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
+| 63 | JSON | language id: json, jsonc | data.json, settings.jsonc |
+| 64 | YAML | language id: yaml | config.yaml |
+| 65 | TOML | language id: toml | Cargo.toml |
+| 66 | XML | language id: xml | config.xml |
+| 67 | CSV | language id: csv | data.csv |
+| 68 | TSV | language id: tsv | data.tsv |
+| 69 | INI | language id: ini | config.ini |
+| 70 | Properties | language id: properties | app.properties |
+| 71 | Log | language id: log | app.log, debug.log |
+| 96 | LaTeX | language id: latex | main.tex |
 
-#### Manifests, Repo Docs & Governance Files
+#### Infrastructure & Tooling Configs
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 89 | package.json | file-pattern: `*/package.json` | package.json |
-| 90 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
-| 91 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 92 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
-| 93 | go.mod | file-pattern: `*/go.mod` | go.mod |
-| 94 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 95 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 96 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 72 | Dockerfile | language id: dockerfile | Dockerfile |
+| 73 | Terraform | language id: terraform | main.tf |
+| 74 | KCL (Kusion Configuration Language) | language id: KCL | main.k |
+| 75 | Docker Compose | language id: dockercompose | compose.yaml |
+| 76 | .ENV | language id: dotenv | .env |
+| 77 | Vite config files | file-pattern: `*/vite.config.*` | vite.config.ts |
+| 78 | NextJS config files | file-pattern: `*/next.config.*` | next.config.mjs |
+| 79 | .gitignore | file-pattern: `*/.gitignore` | .gitignore |
+| 80 | Makefile | language id: makefile | Makefile |
+| 81 | CMake | language id: cmake | CMakeLists.txt |
+| 82 | ESLint config files | file-pattern: `*/eslint.config.*`, `*/.eslintrc*` | eslint.config.mjs, .eslintrc |
+| 83 | Nix | language id: nix | flake.nix |
+| 84 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml |
+| 85 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
+
+#### Manifests
+
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| --- | --- | --- | --- |
+| 86 | package.json | file-pattern: `*/package.json` | package.json |
+| 87 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
+| 88 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 89 | go.mod | file-pattern: `*/go.mod` | go.mod |
+
+#### Repository Documentation & Governance Files
+
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| --- | --- | --- | --- |
+| 90 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 91 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 92 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 93 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
