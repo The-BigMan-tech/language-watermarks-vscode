@@ -1045,6 +1045,7 @@
     Official mark: Not mentioned by the icon source
     Author: vscode-icons
 */
+.monaco-editor[data-uri*="/.eslintrc" i]::after,
 .monaco-editor[data-uri*="/eslint.config." i]::after {
     width: calc(var(--watermark-size) + 5px);
     height: calc(var(--watermark-size) + 5px);

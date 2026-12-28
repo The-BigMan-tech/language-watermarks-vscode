@@ -187,7 +187,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 82 | .gitignore | file-pattern: `*/.gitignore` | .gitignore |
 | 83 | Makefile | language id: makefile | Makefile |
 | 84 | CMake | language id: cmake | CMakeLists.txt |
-| 85 | ESLint config files | file-pattern: `*/eslint.config.*` | eslint.config.mjs |
+| 85 | ESLint config files | file-pattern: `*/eslint.config.*`, `*/.eslintrc*` | eslint.config.mjs, .eslintrc |
 | 86 | Nix | language id: nix | flake.nix |
 | 87 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml |
 | 88 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
