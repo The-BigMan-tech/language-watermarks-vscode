@@ -59,6 +59,8 @@ When you jump between similar languages under the same color theme, like JavaScr
    
 4. `watermarks.css` matches your active file by language ID (`data-mode-id`) or file pattern (`data-uri`). If a rule in the [table](#4-supported-languages--files) uses a language ID and VS Code has not registered it yet, install the relevant language extension or server.
    
+> **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling auto-hide, or increasing the right offset in `watermarks.css`.
+
 ### 3. Customization
 
 - **Variables and styling:** Edit the custom properties under `:root` in `watermarks.css`. Individual rules can also define their own overrides on top of the `:root` defaults.
@@ -174,7 +176,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | --- | --- | --- | --- |
 | 63 | JSON | language id: json, jsonc | data.json, settings.jsonc |
 | 64 | YAML | language id: yaml | config.yaml |
-| 65 | TOML | language id: toml | Cargo.toml |
+| 65 | TOML | language id: toml | config.toml |
 | 66 | XML | language id: xml | config.xml |
 | 67 | CSV | language id: csv | data.csv |
 | 68 | TSV | language id: tsv | data.tsv |
