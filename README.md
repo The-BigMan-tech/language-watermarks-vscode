@@ -26,7 +26,7 @@ Places a low-opacity icon for the active file's language in the bottom-right cor
 
 ### Why This Exists
 
-When you jump between similar languages under the same color theme (like JavaScript and TypeScript, or C and Go), syntax highlighting can look almost identical at a glance, forcing a brief pause on every tab switch. This project adds a quiet visual cue so you immediately know which file or language you are in, without swapping themes or adding UI clutter. 
+When you jump between similar languages under the same color theme, like JavaScript and TypeScript, syntax highlighting and code structure can look almost identical at a glance, forcing a brief pause on every tab switch. This project adds a quiet visual cue so you immediately know which file or language you are in, without swapping themes or adding UI clutter.
 
 ### Who It Is For
 
