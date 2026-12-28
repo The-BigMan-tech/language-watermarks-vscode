@@ -106,7 +106,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 26 | C3 | language id: c3 | main.c3 |
 | 27 | Mojo | language id: mojo | main.mojo |
 | 28 | CUDA C++ | language id: cuda-cpp | kernel.cu, *.cuh |
-| 29 | Goose | language id: goose | flow.goose |
+| 29 | Goose (the new systems language) | language id: goose | main.goose |
 
 #### General-Purpose & Scripting Languages
 
