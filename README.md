@@ -110,7 +110,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 37 | Haskell | language id: haskell | Main.hs |
 | 38 | Clojure | language id: clojure | core.clj |
 | 39 | Perl | language id: perl | script.pl |
-| 40 | Prolog | language id: prolog | rules.pro |
+| 40 | Prolog | language id: prolog | rules.pro (map `.pro` to `prolog` via `files.associations`; `.pl` defaults to `perl`) |
 | 41 | PowerShell | language id: powershell | setup.ps1 |
 | 42 | Julia | language id: julia | script.jl |
 | 43 | Solidity | language id: solidity | Token.sol |
