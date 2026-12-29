@@ -43,9 +43,6 @@ For example, to preserve the watermarks of Python and `pyproject.toml`, your `ke
 ```typescript
 import type { Watermarks } from "./src/type.ts";
 
-export const inputPath = "./watermarks.css";
-export const outputPath = "./output/watermarks.css";
-
 export const keep: Watermarks = {
     LanguageIDs: [
         "python"
@@ -54,6 +51,14 @@ export const keep: Watermarks = {
         "/pyproject.toml"
     ]
 } 
+
+/*
+    Only change these variables if you have a different path for your watermarks.css file 
+    or you want a different output location
+*/
+export const inputPath = "./watermarks.css";
+export const outputPath = "./output/watermarks.css";
+
 ```
 
 ### 5. Run the Purge Command
