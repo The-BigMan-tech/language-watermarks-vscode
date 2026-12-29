@@ -80,6 +80,8 @@ In the root of `purged-watermarks`, create a file named `keep.html`. It determin
 ```
 
 > **Why no `<html>` or `<body>` tags?** PurgeCSS matches raw tags and tokens in the content file. Leaving out the full HTML document wrapper prevents it from accidentally preserving the `html` watermark.
+>
+> The top comment disables `doctype-first` warnings from the HTMLHint extension, if you have it installed.
 
 ### 7. Pick Your Languages / File Patterns
 
