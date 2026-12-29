@@ -8,8 +8,8 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 
 - [Introduction](#introduction-)
   - [What It Does](#what-it-does)
-  - [Why This Exists](#why-this-exists)
-  - [Who It Is For](#who-it-is-for)
+  - [Why I Made It](#why-i-made-it)
+  - [Who Is It For?](#why-i-made-it)
 - [How to Use It](#how-to-use-it-)
   - [1. Prerequisites](#1-prerequisites)
   - [2. Setup Steps](#2-setup-steps)
@@ -25,11 +25,11 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 
 Places a low-opacity icon for the active file's language in the bottom-right corner of the VS Code editor canvas.
 
-### Why This Exists
+### Why I Made It
 
 When you jump between similar languages under the same color theme, like JavaScript and TypeScript, syntax highlighting and code structure can look almost identical at a glance, forcing a brief pause on every tab switch. This project adds a quiet visual cue so you immediately know which file or language you are in, without swapping themes or adding UI clutter.
 
-### Who It Is For
+### Who Is It For?
 
 - Maintainers working across polyglot repositories.
 - Developers who frequently juggle two or more similar programming languages.
@@ -239,7 +239,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 
 ## Is the stylesheet too large for you? 📦
 
-If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow the [PurgeCSS trimming tutorial](https://github.com/The-BigMan-tech/language-watermarks-vscode/blob/master/watermarks-purger/README.md) to shrink it down.
+If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow this [walkthrough](https://github.com/The-BigMan-tech/language-watermarks-vscode/blob/master/watermarks-purger/README.md) to shrink it down.
 
 ## Credits & Disclaimer ⚠️
 
