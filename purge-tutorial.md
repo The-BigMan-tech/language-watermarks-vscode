@@ -89,13 +89,13 @@ To preserve a target by its language ID, add an empty `div` with a `data-mode-id
 
 Place your cursor inside the quotes of `data-mode-id=""` (or `data-uri=""`) and press **`Ctrl+Space`** (or **`Cmd+Space`** on macOS). VS Code will suggest the supported values from `purge-intellisense.json` so you can pick the ones you want to keep.
 
-For example, copy the following snippet to preserve the watermarks for Python and Ruby:
+For example, copy the following snippet to preserve the watermarks for Python and `pyproject.toml`:
 
 ```html
 <!-- htmlhint-disable-next-line doctype-first -->
 <div class="monaco-editor monaco-diff-editor">
     <div data-mode-id="python"></div>
-    <div data-mode-id="ruby"></div>
+    <div data-uri="/pyproject.toml"></div>
 </div>
 ```
 
