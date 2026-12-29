@@ -22,7 +22,7 @@ Download these two files from the latest [GitHub Release](https://github.com/The
 1. `watermarks.css` — the full watermark stylesheet.
 2. `watermarks-purger.zip` — a self-contained TypeScript utility in `language-watermarks-vscode` that helps prune the stylesheet.
 
-Unzip `watermarks-purger.zip`, place `watermarks.css` in the unzipped folder and open the folder in VS Code.
+Extract `watermarks-purger.zip` into a `watermarks-purger` folder, place `watermarks.css` inside that folder, and open it in VS Code.
 
 ### 3. Install the Dependencies
 
