@@ -1,13 +1,13 @@
 {
     "name": "watermarks-purger",
     "version": "1.0.0",
-    "description": "A folder containing the script you need to purge the watermarks stylesheet",
+    "description": "A self-contained TypeScript utility in `language-watermarks-vscode` that helps prune watermarks.",
     "type": "module",
-    "main": "index.js",
     "scripts": {
         "purge": "tsx ./src/index.ts"
     },
     "dependencies": {
+        "ansis": "^4.6.2",
         "css-tree": "^3.2.1",
         "tsx": "^4.23.15"
     },

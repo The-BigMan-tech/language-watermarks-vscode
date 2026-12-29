@@ -118,7 +118,7 @@ type FilePatterns =
     | "/settings.gradle"
     | "/settings.gradle.kts";
 
-export interface WatermarksToKeep {
+export interface Watermarks {
     LanguageIDs: LanguageIDs[];
     FilePatterns: Array<FilePatterns | RegExp>;
 }

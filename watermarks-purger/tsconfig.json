@@ -1,7 +1,7 @@
 {
     "include": [
         "./src/**/*",
-        "src/type.ts",
+        "./keep.ts"
     ],
     "compilerOptions": {
         "target": "es2024",

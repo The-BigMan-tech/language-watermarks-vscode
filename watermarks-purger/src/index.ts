@@ -1,8 +1,10 @@
+import { inputPath, keep, outputPath } from "../keep.ts";
+
 import fs from "node:fs";
 import path from "node:path";
 
 import prettier from "prettier";
-import { inputPath, keep, outputPath } from "./keep.ts";
+import ansis from "ansis";
 
 import {
     parse,
@@ -307,6 +309,8 @@ async function main() {
 
     fs.mkdirSync(path.dirname(outputPath), { recursive: true });
     fs.writeFileSync(outputPath, formatted);
+
+    console.log(ansis.green('\nSuccessfully emitted the purged watermarks'));
 }
 
 main();
