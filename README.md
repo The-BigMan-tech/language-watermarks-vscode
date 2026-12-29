@@ -16,6 +16,7 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
   - [3. Customization](#3-customization)
   - [4. Supported Languages & Files](#4-supported-languages--files)
 - [Suggestions & Issues](#suggestions--issues-)
+- [Is the stylesheet too large for you?](#is-the-stylesheet-too-large-for-you-)
 - [Credits & Disclaimer](#credits--disclaimer-️)
 
 ## Introduction 📖
@@ -51,13 +52,13 @@ When you jump between similar languages under the same color theme, like JavaScr
 
    ```json
    "vscode_custom_css.imports": [
-     "file:///path/to/language-watermarks-vscode/watermarks.css"
+        "file:///path/to/language-watermarks-vscode/watermarks.css"
    ]
    ```
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
    
-4. `watermarks.css` matches your active file by language ID (`data-mode-id`) or file pattern (`data-uri`). If a rule in the [table](#4-supported-languages--files) uses a language ID and VS Code has not registered it yet, install the relevant language extension or server.
+4. `watermarks.css` matches your active file by language ID or file pattern. If a file type in the [watermarks table](#4-supported-languages--files) uses a language ID and VS Code has not registered it yet, install the relevant language extension or server.
    
 > **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
 
@@ -235,6 +236,10 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 - **Rendering bugs:** If an icon renders incorrectly on a recent stable version of VS Code, open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) with your VS Code version and reproduction details. Issues on outdated VS Code versions or Insiders builds may be closed.
 
 > **Note:** Pull requests are disabled so icon attribution and licensing details can be handled directly by the maintainer.
+
+## Is the stylesheet too large for you? 📦
+
+If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow the [PurgeCSS trimming tutorial](./purge-tutorial.md) to shrink it down.
 
 ## Credits & Disclaimer ⚠️
 
