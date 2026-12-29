@@ -1,6 +1,6 @@
 # language-watermarks-vscode
 
-Subtle, per-language watermark icons for your VS Code editor canvas, giving you effortless peripheral context when switching between similar languages under the same color theme.
+Subtle, per-language watermark icons for your VS Code editor canvas, giving you a quiet visual cue so you can tell which language you're in.
 
 ![Per-language watermark icons in VS Code](./preview.png)
 
@@ -9,14 +9,14 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 - [Introduction](#introduction-)
   - [What It Does](#what-it-does)
   - [Why I Made It](#why-i-made-it)
-  - [Who Is It For?](#why-i-made-it)
+  - [Who Is It For?](#who-is-it-for)
 - [How to Use It](#how-to-use-it-)
   - [1. Prerequisites](#1-prerequisites)
   - [2. Setup Steps](#2-setup-steps)
   - [3. Customization](#3-customization)
   - [4. Supported Languages & Files](#4-supported-languages--files)
 - [Suggestions & Issues](#suggestions--issues-)
-- [Is the stylesheet too large for you?](#is-the-stylesheet-too-large-for-you-)
+- [Trimming the Stylesheet](#trimming-the-stylesheet-)
 - [Credits & Disclaimer](#credits--disclaimer-️)
 
 ## Introduction 📖
@@ -40,7 +40,7 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 ### 1. Prerequisites
 
-- A recent version of VS Code (tested on `1.151.1` and `1.130.0`).
+- A recent version of VS Code (tested on `1.130.0` and `1.151.1`).
 - A dark theme is recommended, since the watermark colors were tuned for dark canvases.
 - A CSS loader extension such as **Custom CSS and JS Loader** (the only loader tested with this setup).
 
@@ -237,7 +237,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 
 > **Note:** Pull requests are disabled so icon attribution and licensing details can be handled directly by the maintainer.
 
-## Is the stylesheet too large for you? 📦
+## Trimming the Stylesheet 📦
 
 If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow this [walkthrough](https://github.com/The-BigMan-tech/language-watermarks-vscode/blob/master/watermarks-purger/README.md) to shrink it down.
 
