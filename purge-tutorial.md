@@ -99,6 +99,8 @@ For example, copy the following snippet to preserve the watermarks for Python an
 </div>
 ```
 
+> **Note:** Delete unused lines instead of commenting them out. This is because HTML comments do not hide entries from PurgeCSS; its default extractor still reads commented-out tokens.
+
 ## Purging the Stylesheet
 
 ### 8. Run PurgeCSS
