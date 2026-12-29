@@ -1,10 +1,5 @@
 import type { Watermarks } from "./src/type.ts";
 
-// Only change these if you moved watermarks.css or want a different output location
-
-export const inputPath = "./watermarks.css";
-export const outputPath = "./output/watermarks.css";
-
 export const keep: Watermarks = {
     LanguageIDs: [
         "python"
@@ -13,3 +8,10 @@ export const keep: Watermarks = {
         "/pyproject.toml"
     ]
 } 
+
+/*
+    Only change these variables if you have a different path for your watermarks.css file 
+    or you want a different output location
+*/
+export const inputPath = "./watermarks.css";
+export const outputPath = "./output/watermarks.css";
