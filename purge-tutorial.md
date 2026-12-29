@@ -87,15 +87,14 @@ In the root of `purged-watermarks`, create a file named `keep.html`. It determin
 
 To preserve a target by its language ID, add an empty `div` with a `data-mode-id` attribute inside the parent `div`. For targets matched by a file pattern in the [watermarks table](https://github.com/The-BigMan-tech/language-watermarks-vscode#4-supported-languages--files), use a `data-uri` attribute instead.
 
-Place your cursor inside the quotes of `data-mode-id=""` (or `data-uri=""`) and press **`Ctrl+Space`** (or **`Cmd+Space`** on macOS). VS Code will suggest the supported values from `purge-intellisense.json` so you can pick the ones you want to keep.
+Place your cursor inside the quotes of `data-mode-id=""` and press **`Ctrl+Space`** (or **`Cmd+Space`** on macOS). VS Code will suggest the supported values from `purge-intellisense.json` so you can pick the ones you want to keep.
 
-For example, copy the following snippet to preserve the watermarks for Python and `pyproject.toml`:
+For example, copy the following snippet to preserve the watermark for Python:
 
 ```html
 <!-- htmlhint-disable-next-line doctype-first -->
 <div class="monaco-editor monaco-diff-editor">
     <div data-mode-id="python"></div>
-    <div data-uri="/pyproject.toml"></div>
 </div>
 ```
 
