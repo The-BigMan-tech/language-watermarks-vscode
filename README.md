@@ -63,9 +63,9 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 ### 3. Customization
 
-- **Variables and styling:** Edit the custom properties under `:root` in `watermarks.css`. Individual rules can also define their own overrides on top of the `:root` defaults.
+- **Variables and styling:** Edit the opacity and size of the watermarks through the custom properties under `:root` in `watermarks.css`. Individual watermark rules can also define their own overrides on top of the `:root` defaults.
   
-- **Replacing icons:** Find the target language rule and replace the value inside `url(...)` with a Base64-encoded image string.
+- **Replacing icons:** Find the target watermark rule and replace the value inside `url(...)` with a Base64-encoded image string.
 
 ### 4. Supported Languages & Files
 
