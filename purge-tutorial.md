@@ -35,7 +35,7 @@ purgecss --version
 
 ### 3. Get the Required Files
 
-Download these two files from the latest GitHub Release:
+Download these two files from the latest [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases):
 
 1. `watermarks.css` — the full watermark stylesheet.
 2. `purge-intellisense.json` — the VS Code HTML Custom Data file that gives you autocomplete for the supported language targets.
