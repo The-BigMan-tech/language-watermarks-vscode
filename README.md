@@ -70,7 +70,7 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 ### 4. Supported Languages & Files
 
-This repository already did the hunt for icons, color tuning, and Base64 encoding across 100 targets. Here is what is available:
+This repository already did the hunt for icons, color tuning, and Base64 encoding across 100+ targets. Here is what is available:
 
 #### Frontend & Markup
 
@@ -217,15 +217,16 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 94 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
 | 95 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
 | 96 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 97 | go.work | file-pattern: `*/go.work` | go.work |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 97 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 98 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 99 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 100 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 98 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 99 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 100 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 101 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 

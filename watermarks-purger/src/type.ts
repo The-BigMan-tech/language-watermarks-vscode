@@ -96,6 +96,7 @@ type FilePatterns =
     | "/CODEOWNERS"
     | "/pyproject.toml"
     | "/go.mod"
+    | "/go.work"
     | ".solid.jsx"
     | ".solid.tsx"
     | ".component.ts"
