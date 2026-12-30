@@ -83,6 +83,7 @@ type FilePatterns =
     | "/tsconfig.json"
     | "/vite.config."
     | "/next.config."
+    | "/nuxt.config."
     | ".svg"
     | "/.gitignore"
     | "/.eslintrc"

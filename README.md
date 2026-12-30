@@ -208,25 +208,26 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 90 | EsBuild config file | file-pattern: `*/esbuild.config.*` | esbuild.config.js, esbuild.config.ts |
 | 91 | Rollup config file | file-pattern: `*/rollup.config.*` | rollup.config.js, rollup.config.ts |
 | 92 | Vitest config file | file-pattern: `*/vitest.config.*` | vitest.config.js, vitest.config.ts |
+| 93 | Nuxt config file | file-pattern: `*/nuxt.config.*` | nuxt.config.js, nuxt.config.ts |
 
 #### Manifests
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 93 | package.json | file-pattern: `*/package.json` | package.json |
-| 94 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
-| 95 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
-| 96 | go.mod | file-pattern: `*/go.mod` | go.mod |
-| 97 | go.work | file-pattern: `*/go.work` | go.work |
+| 94 | package.json | file-pattern: `*/package.json` | package.json |
+| 95 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
+| 96 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 97 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 98 | go.work | file-pattern: `*/go.work` | go.work |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 98 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 99 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 100 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 101 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 99 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 100 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 101 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 102 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
