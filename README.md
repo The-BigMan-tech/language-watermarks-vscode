@@ -58,7 +58,7 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
    
-4. `watermarks.css` matches your active file through its language ID or file pattern. If a file type in the [watermarks table](#4-supported-languages--files) is matched by its language ID and VS Code has not registered it yet, install the relevant language extension or server.
+4. `watermarks.css` matches your active file through its language ID or file pattern. If a file type in the [watermarks table](#4-supported-languages--files) is matched by its language ID and VS Code has not registered it yet, install the relevant language extension.
    
 > **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
 
