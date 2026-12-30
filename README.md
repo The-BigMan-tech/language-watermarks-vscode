@@ -239,7 +239,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 
 ## Trimming the Stylesheet 📦
 
-If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow this [walkthrough](https://github.com/The-BigMan-tech/language-watermarks-vscode/blob/master/watermarks-purger/README.md) to shrink it down.
+If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow this [walkthrough](https://github.com/The-BigMan-tech/language-watermarks-vscode/blob/master/watermarks-purger/README.md) to automatically trim it down.
 
 ## Credits & Disclaimer ⚠️
 
