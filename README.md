@@ -210,27 +210,28 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 91 | Rollup config file | file-pattern: `*/rollup.config.*` | rollup.config.js, rollup.config.ts |
 | 92 | Vitest config file | file-pattern: `*/vitest.config.*` | vitest.config.js, vitest.config.ts |
 | 93 | Nuxt config file | file-pattern: `*/nuxt.config.*` | nuxt.config.js, nuxt.config.ts |
+| 94 | Astro config file | file-pattern: `*/astro.config.*` | astro.config.js, astro.config.ts |
 
 #### Manifests
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 94 | package.json | file-pattern: `*/package.json` | package.json |
-| 95 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
-| 96 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
-| 97 | go.mod | file-pattern: `*/go.mod` | go.mod |
-| 98 | go.work | file-pattern: `*/go.work` | go.work |
-| 99 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
-| 100 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
+| 95 | package.json | file-pattern: `*/package.json` | package.json |
+| 96 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
+| 97 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 98 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 99 | go.work | file-pattern: `*/go.work` | go.work |
+| 100 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
+| 101 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 101 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 102 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 103 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 104 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 102 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 103 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 104 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 105 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
@@ -248,13 +249,19 @@ If you mind the size of the stylesheet that will be loaded into VS Code during s
 
 ## Icon Sources 🎨
 
-The following platforms are among ons and graphic assets in this project:
+The following platforms and websites provide the icons and graphic assets used in this project:
 
-- [Flaticon](https://www.flaticon.com/)
+**General Icon Sources**
+
 - [The Noun Project](https://thenounproject.com/)
 - [SVG Repo](https://www.svgrepo.com/)
 - [Simple Icons](https://simpleicons.org/)
 
+**Technology-Specific Sources**
+
+- [C3 Programming Language](https://c3-lang.org/) — Specifically for the C3 icon.
+- [CNCF Icons](https://cncf-icons.com/icons/kcl/) — Specifically for the KCL icon.
+  
 ## Credits & Disclaimer ⚠️
 
 This repository is released under the MIT License, but that license does not automatically extend to third-party icons and graphic assets included in `watermarks.css`. Each asset remains subject to its respective license and usage terms.
@@ -262,3 +269,5 @@ This repository is released under the MIT License, but that license does not aut
 Refer to the comments in `watermarks.css` for per-target icon sources, attribution details, license information, and modifications. Where licensing or redistribution permissions are unclear or restrictive, do not assume the asset can be redistributed; verify the applicable terms or obtain permission from the rights holder before doing so.
 
 This project is independently maintained and is not officially affiliated with or endorsed by the owners of the referenced brands, logos, or icon sources.
+
+> ⭐ **Enjoying Language Watermarks?** If you find this project useful, consider giving the [repository](https://github.com/The-BigMan-tech/language-watermarks-vscode) a star. Your support is appreciated!

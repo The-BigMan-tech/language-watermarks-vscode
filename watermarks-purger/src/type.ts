@@ -84,6 +84,7 @@ type FilePatterns =
     | "/vite.config."
     | "/next.config."
     | "/nuxt.config."
+    | "/astro.config."
     | ".svg"
     | "/.gitignore"
     | "/.eslintrc"
