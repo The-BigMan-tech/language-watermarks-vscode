@@ -83,4 +83,6 @@ Add the newly generated `./output/watermarks.css` file to your VS Code CSS loade
 ]
 ```
 
-> **Note:** In my test run against the `v2026.12.28.2` release, the example config cut the output to ~126 KB from ~4 MB (about 97% smaller). Your exact savings will vary with the stylesheet version and your `keep` list.
+> **Note:** In my test run against release `v2026.12.28.2`, the example configuration reduced the output size from approximately 4 MB to 126 KB (about 97% smaller). Your actual savings will vary depending on the stylesheet version and your `keep` list.
+
+> If you encounter any issues with the purger, please open an [Issue](https://github.com/The-BigMan-tech/language-watermarks-vscode/issues) 
