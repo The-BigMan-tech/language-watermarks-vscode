@@ -105,6 +105,8 @@ type FilePatterns =
     | ".s"
     | ".nasm"
     | ".d"
+    | ".gemspec"
+    | "Gemfile"
     | ".mysql.sql"
     | ".pg.sql"
     | ".pgsql.sql"

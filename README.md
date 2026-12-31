@@ -219,15 +219,17 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 96 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
 | 97 | go.mod | file-pattern: `*/go.mod` | go.mod |
 | 98 | go.work | file-pattern: `*/go.work` | go.work |
+| 99 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
+| 100 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 99 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 100 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 101 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 102 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 101 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 102 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 103 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 104 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
