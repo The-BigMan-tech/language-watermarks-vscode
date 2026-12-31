@@ -216,27 +216,28 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 97 | Tauri config file | file-pattern: `*/tauri.conf.json` | tauri.conf.json |
 | 98 | ANTLR files | file-pattern: `*.g`, `*.g4`, `*.interp` | MyGrammar.g, MyGrammar.g4, MyGrammar.interp |
 | 99 | Webpack config file | file-pattern: `webpack.config.*` | webpack.config.ts, webpack.config.js |
+| 100 | Legacy Tailwind config file | file-pattern: `*/tailwind.config.*` | tailwind.config.ts, tailwind.config.js |
 
 #### Manifests
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 100 | package.json | file-pattern: `*/package.json` | package.json |
-| 101 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
-| 102 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
-| 103 | go.mod | file-pattern: `*/go.mod` | go.mod |
-| 104 | go.work | file-pattern: `*/go.work` | go.work |
-| 105 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
-| 106 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
+| 101 | package.json | file-pattern: `*/package.json` | package.json |
+| 102 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
+| 103 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 104 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 105 | go.work | file-pattern: `*/go.work` | go.work |
+| 106 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
+| 107 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 107 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 108 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 109 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 110 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 108 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 109 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 110 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 111 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 

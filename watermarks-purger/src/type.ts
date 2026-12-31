@@ -97,6 +97,7 @@ type FilePatterns =
     | "/esbuild.config."
     | "/rollup.config."
     | "/vitest.config."
+    | "/tailwind.config."
     | "/webpack.config."
     | "/CODEOWNERS"
     | "/pyproject.toml"
