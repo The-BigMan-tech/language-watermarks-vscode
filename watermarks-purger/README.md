@@ -61,6 +61,8 @@ export const outputPath = "./output/watermarks.css";
 
 ```
 
+> Note: The IntelliSense definitions in `watermarks-purger.zip` are matched to the `watermarks.css` file from the same release version. Make sure you use the corresponding files together to avoid mismatches.
+
 ### 5. Run the Purge Command
 
 Open the terminal inside `watermarks-purger` and run:
