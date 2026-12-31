@@ -188,7 +188,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 74 | Log | language id: log, Log | app.log, debug.log |
 | 75 | LaTeX | language id: latex | main.tex |
 
-#### Infrastructure & Tooling Configs
+#### Infrastructure Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
@@ -197,47 +197,53 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 78 | KCL (Kusion Configuration Language) | language id: KCL | main.k |
 | 79 | Docker Compose | language id: dockercompose | compose.yaml |
 | 80 | .ENV | language id: dotenv | .env |
-| 81 | Vite config files | file-pattern: `*/vite.config.*` | vite.config.ts |
-| 82 | NextJS config files | file-pattern: `*/next.config.*` | next.config.mjs |
-| 83 | .gitignore | file-pattern: `*/.gitignore` | .gitignore |
-| 84 | Makefile | language id: makefile | Makefile |
-| 85 | CMake | language id: cmake | CMakeLists.txt |
-| 86 | ESLint config files | file-pattern: `*/eslint.config.*`, `*/.eslintrc*` | eslint.config.mjs, .eslintrc |
-| 87 | Nix | language id: nix | flake.nix |
-| 88 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml |
-| 89 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
-| 90 | NGINX config files | file-pattern: `*/nginx.conf`, `*/fastcgi_params`, `*/fastcgi.conf`, `*/proxy_params`, `*/scgi_params`, `*/uwsgi_params` | nginx.conf, fastcgi_params, fastcgi.conf, proxy_params, scgi_params, uwsgi_params |
-| 91 | EsBuild config file | file-pattern: `*/esbuild.config.*` | esbuild.config.js, esbuild.config.ts |
-| 92 | Rollup config file | file-pattern: `*/rollup.config.*` | rollup.config.js, rollup.config.ts |
-| 93 | Vitest config file | file-pattern: `*/vitest.config.*` | vitest.config.js, vitest.config.ts |
-| 94 | Nuxt config file | file-pattern: `*/nuxt.config.*` | nuxt.config.js, nuxt.config.ts |
-| 95 | Astro config file | file-pattern: `*/astro.config.*` | astro.config.js, astro.config.ts |
-| 96 | SWC config file | file-pattern: `*/.swcrc` | .swcrc |
-| 97 | Tauri config file | file-pattern: `*/tauri.conf.json` | tauri.conf.json |
-| 98 | ANTLR files | file-pattern: `*.g`, `*.g4`, `*.interp` | MyGrammar.g, MyGrammar.g4, MyGrammar.interp |
-| 99 | Webpack config file | file-pattern: `webpack.config.*` | webpack.config.ts, webpack.config.js |
-| 100 | Legacy Tailwind config file | file-pattern: `*/tailwind.config.*` | tailwind.config.ts, tailwind.config.js |
+| 81 | .gitignore | file-pattern: `*/.gitignore` | .gitignore |
+| 82 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml |
+
+#### Tooling Configs
+
+| # | Language / Target | Language ID / File Pattern | Example Filenames |
+| --- | --- | --- | --- |
+| 83 | Nix | language id: nix | flake.nix |
+| 84 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
+| 85 | Makefile | language id: makefile | Makefile |
+| 86 | CMake | language id: cmake | CMakeLists.txt |
+| 87 | Apache HTTP Server config files | file-pattern: `*/.htaccess`, `*/httpd.conf`, `*/apache2.conf`, `*/ports.conf` | .htaccess, httpd.conf, apache2.conf, ports.conf |
+| 88 | Vite config files | file-pattern: `*/vite.config.*` | vite.config.ts |
+| 89 | ESLint config files | file-pattern: `*/eslint.config.*`, `*/.eslintrc*` | eslint.config.mjs, .eslintrc |
+| 90 | NextJS config files | file-pattern: `*/next.config.*` | next.config.mjs |
+| 91 | NGINX config files | file-pattern: `*/nginx.conf`, `*/fastcgi_params`, `*/fastcgi.conf`, `*/proxy_params`, `*/scgi_params`, `*/uwsgi_params` | nginx.conf, fastcgi_params, fastcgi.conf, proxy_params, scgi_params, uwsgi_params |
+| 92 | EsBuild config file | file-pattern: `*/esbuild.config.*` | esbuild.config.js, esbuild.config.ts |
+| 93 | Rollup config file | file-pattern: `*/rollup.config.*` | rollup.config.js, rollup.config.ts |
+| 94 | Vitest config file | file-pattern: `*/vitest.config.*` | vitest.config.js, vitest.config.ts |
+| 95 | Nuxt config file | file-pattern: `*/nuxt.config.*` | nuxt.config.js, nuxt.config.ts |
+| 96 | Astro config file | file-pattern: `*/astro.config.*` | astro.config.js, astro.config.ts |
+| 97 | SWC config file | file-pattern: `*/.swcrc` | .swcrc |
+| 98 | Tauri config file | file-pattern: `*/tauri.conf.json` | tauri.conf.json |
+| 99 | ANTLR files | file-pattern: `*.g`, `*.g4`, `*.interp` | MyGrammar.g, MyGrammar.g4, MyGrammar.interp |
+| 100 | Webpack config file | file-pattern: `webpack.config.*` | webpack.config.ts, webpack.config.js |
+| 101 | Legacy Tailwind config file | file-pattern: `*/tailwind.config.*` | tailwind.config.ts, tailwind.config.js |
 
 #### Manifests
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 101 | package.json | file-pattern: `*/package.json` | package.json |
-| 102 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
-| 103 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
-| 104 | go.mod | file-pattern: `*/go.mod` | go.mod |
-| 105 | go.work | file-pattern: `*/go.work` | go.work |
-| 106 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
-| 107 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
+| 102 | package.json | file-pattern: `*/package.json` | package.json |
+| 103 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
+| 104 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 105 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 106 | go.work | file-pattern: `*/go.work` | go.work |
+| 107 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
+| 108 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 108 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 109 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 110 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 111 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 109 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 110 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 111 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 112 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
