@@ -17,6 +17,7 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
   - [4. Supported Languages & Files](#4-supported-languages--files)
 - [Suggestions & Issues](#suggestions--issues-)
 - [Trimming the Stylesheet](#trimming-the-stylesheet-)
+- [Icon Sources](#icon-sources-)
 - [Credits & Disclaimer](#credits--disclaimer-️)
 
 ## Introduction 📖
