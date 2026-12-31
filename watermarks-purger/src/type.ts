@@ -26,6 +26,7 @@ type LanguageIDs =
     | "cuda-cpp"
     | "goose"
     | "csharp"
+    | "coffeescript"
     | "python"
     | "java"
     | "php"
@@ -96,6 +97,7 @@ type FilePatterns =
     | "/esbuild.config."
     | "/rollup.config."
     | "/vitest.config."
+    | "/webpack.config."
     | "/CODEOWNERS"
     | "/pyproject.toml"
     | "/go.mod"
@@ -128,6 +130,9 @@ type FilePatterns =
     | ".pg.sql"
     | ".pgsql.sql"
     | ".sqlite.sql"
+    | ".g"
+    | ".g4"
+    | ".interp"
     | ".mongodb.js";
 
 export interface Watermarks {
