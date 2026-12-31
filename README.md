@@ -205,33 +205,35 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 86 | Nix | language id: nix | flake.nix |
 | 87 | YAML files under .github | file-pattern: `*/.github/*.yml`, `*/.github/*.yaml` | .github/workflows/ci.yml |
 | 88 | Gradle | file-pattern: `*/build.gradle`, `*/build.gradle.kts`, `*/settings.gradle`, `*/settings.gradle.kts` | build.gradle.kts |
-| 89 | NGINX config file | language id: nginx | nginx.conf |
+| 89 | NGINX config files | file-pattern: `*/nginx.conf`, `*/fastcgi_params`, `*/fastcgi.conf`, `*/proxy_params`, `*/scgi_params`, `*/uwsgi_params` | nginx.conf, fastcgi_params, fastcgi.conf, proxy_params, scgi_params, uwsgi_params |
 | 90 | EsBuild config file | file-pattern: `*/esbuild.config.*` | esbuild.config.js, esbuild.config.ts |
 | 91 | Rollup config file | file-pattern: `*/rollup.config.*` | rollup.config.js, rollup.config.ts |
 | 92 | Vitest config file | file-pattern: `*/vitest.config.*` | vitest.config.js, vitest.config.ts |
 | 93 | Nuxt config file | file-pattern: `*/nuxt.config.*` | nuxt.config.js, nuxt.config.ts |
 | 94 | Astro config file | file-pattern: `*/astro.config.*` | astro.config.js, astro.config.ts |
+| 95 | SWC config file | file-pattern: `*/.swcrc` | .swcrc |
+| 96 | Tauri config file | file-pattern: `*/tauri.conf.json` | tauri.conf.json |
 
 #### Manifests
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 95 | package.json | file-pattern: `*/package.json` | package.json |
-| 96 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
-| 97 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
-| 98 | go.mod | file-pattern: `*/go.mod` | go.mod |
-| 99 | go.work | file-pattern: `*/go.work` | go.work |
-| 100 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
-| 101 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
+| 97 | package.json | file-pattern: `*/package.json` | package.json |
+| 98 | tsconfig.json | file-pattern: `*/tsconfig.json` | tsconfig.json |
+| 99 | pyproject.toml | file-pattern: `*/pyproject.toml` | pyproject.toml |
+| 100 | go.mod | file-pattern: `*/go.mod` | go.mod |
+| 101 | go.work | file-pattern: `*/go.work` | go.work |
+| 102 | Gemfile | file-pattern: `*/Gemfile` | Gemfile |
+| 103 | gemspec file | file-pattern: `*.gemspec` | my_gem.gemspec |
 
 #### Repository Documentation & Governance Files
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
 | --- | --- | --- | --- |
-| 102 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
-| 103 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
-| 104 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
-| 105 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
+| 104 | CODEOWNERS file | file-pattern: `*/CODEOWNERS` | CODEOWNERS |
+| 105 | CLAUDE.md | file-pattern: `*/CLAUDE.md` | CLAUDE.md |
+| 106 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
+| 107 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
 > **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
 
@@ -256,6 +258,7 @@ The following platforms and websites provide the icons and graphic assets used i
 - [The Noun Project](https://thenounproject.com/)
 - [SVG Repo](https://www.svgrepo.com/)
 - [Simple Icons](https://simpleicons.org/)
+- [Tech Icons](https://techicons.dev/)
 
 **Technology-Specific Sources**
 

@@ -110,6 +110,8 @@ type FilePatterns =
     | "/build.gradle.kts"
     | "/settings.gradle"
     | "/settings.gradle.kts"
+    | "/tauri.conf.json"
+    | "/.swcrc"
     | "/Gemfile"
     | ".svg"
     | ".yml"
