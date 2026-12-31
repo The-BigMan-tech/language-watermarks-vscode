@@ -245,6 +245,19 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 
 If you mind the size of the stylesheet that will be loaded into VS Code during startup, you may want a subset with only the watermarks you need. Follow this [walkthrough](https://github.com/The-BigMan-tech/language-watermarks-vscode/blob/master/watermarks-purger/README.md) to automatically trim it down.
 
+## Icon Sources 🎨
+
+The following platforms are among ons and graphic assets in this project:
+
+- [Flaticon](https://www.flaticon.com/)
+- [The Noun Project](https://thenounproject.com/)
+- [SVG Repo](https://www.svgrepo.com/)
+- [Simple Icons](https://simpleicons.org/)
+
 ## Credits & Disclaimer ⚠️
 
-Releasing this repository under the MIT License does not mean every embedded icon is covered by MIT. Check the comments in `watermarks.css` for per-target attribution, license notes, and modifications; treat entries with unverified or restrictive licenses as local/personal-use only and verify terms before redistributing, and note that this repository does not have any official endorsement from the sources of the icons.
+This repository is released under the MIT License, but that license does not automatically extend to third-party icons and graphic assets included in `watermarks.css`. Each asset remains subject to its respective license and usage terms.
+
+Refer to the comments in `watermarks.css` for per-target icon sources, attribution details, license information, and modifications. Where licensing or redistribution permissions are unclear or restrictive, do not assume the asset can be redistributed; verify the applicable terms or obtain permission from the rights holder before doing so.
+
+This project is independently maintained and is not officially affiliated with or endorsed by the owners of the referenced brands, logos, or icon sources.
