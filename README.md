@@ -49,13 +49,15 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 1. Go to a [GitHub Release](https://github.com/The-BigMan-tech/language-watermarks-vscode/releases) and download the `watermarks.css` asset. If it isn't attached to that release, download the source archive, extract it, and pull out `watermarks.css`.
    
-2. Add the local `file:///` path to your VS Code `settings.json`:
+2. Add the local `file:///` path to your VS Code `settings.json` under `vscode_custom_css.imports`. An example is:
 
    ```json
    "vscode_custom_css.imports": [
-        "file:///path/to/language-watermarks-vscode/watermarks.css"
+       "file:///path/to/language-watermarks-vscode/watermarks.css"
    ]
    ```
+
+   > 💡 Replace `path/to/language-watermarks-vscode/watermarks.css` with the actual path to your `watermarks.css` file. Keep the `file:///` prefix and use forward slashes (`/`) rather than Windows backslashes (`\`).
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
    
