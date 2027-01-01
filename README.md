@@ -10,7 +10,7 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
   - [What It Does](#what-it-does)
   - [Why I Made It](#why-i-made-it)
   - [Who It Is For](#who-it-is-for)
-- [Installation](#installation)
+- [Installation](#installation-)
   - [1. Prerequisites](#1-prerequisites)
   - [2. Setup Steps](#2-setup-steps)
   - [3. Customization](#3-customization)
