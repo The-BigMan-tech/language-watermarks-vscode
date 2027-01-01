@@ -59,8 +59,8 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
    
-4. `watermarks.css` matches your active file through its language ID or file pattern. If a file type in the [watermarks table](#4-supported-languages--files) is matched by its language ID and VS Code has not registered it yet, install the relevant language extension.
-   
+4. `watermarks.css` identifies the active file type using its language ID or file pattern. If a file type listed in the [supported languages and files table](#4-supported-languages--files) is matched by its language ID, but VS Code does not yet recognise that language, install the relevant language extension.
+
 > **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
 
 ### 3. Customization
@@ -245,7 +245,9 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 111 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
 | 112 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
-> **Note:** In `watermarks.css`, language IDs are matched via `data-mode-id` and file patterns via `data-uri`.
+> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. These watermarks identify the technology or purpose associated with a file rather than the programming language it's written in, helping distinguish technology-specific files from other files written in the same language.
+
+> **Note:** In `watermarks.css`, language IDs are matched using `data-mode-id`, while file patterns are matched using `data-uri`.
 
 ## Suggestions & Issues 💬
 
