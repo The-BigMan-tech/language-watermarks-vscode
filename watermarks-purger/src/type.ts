@@ -138,7 +138,8 @@ type FilePatterns =
     | ".g"
     | ".g4"
     | ".interp"
-    | ".mongodb.js";
+    | ".mongodb.js"
+    | ".mcfunction";
 
 export interface Watermarks {
     LanguageIDs: LanguageIDs[];
