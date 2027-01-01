@@ -71,7 +71,7 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 ### 4. Supported Languages & Files
 
-This repository already did the hunt for icons, color tuning, and Base64 encoding across 100+ targets. Here is what is available:
+This repository has already done the hunting for icons and color tuning across 100+ targets. Here's what's available:
 
 #### Frontend & Markup
 
@@ -245,7 +245,7 @@ This repository already did the hunt for icons, color tuning, and Base64 encodin
 | 111 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
 | 112 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
-> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. These watermarks identify the technology or purpose associated with a file rather than the programming language it's written in, helping distinguish technology-specific files from other files written in the same language.
+> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. These watermarks identify the technology or purpose associated with a file rather than the programming language it's written in, helping to distinguish such files from others written in the same language (e.g., `eslint.config.*` files).
 
 > **Note:** In `watermarks.css`, language IDs are matched using `data-mode-id`, while file patterns are matched using `data-uri`.
 
