@@ -273,6 +273,7 @@ The following platforms and websites provide the icons and graphic assets used i
 - [SVG Repo](https://www.svgrepo.com/)
 - [Simple Icons](https://simpleicons.org/)
 - [Tech Icons](https://techicons.dev/)
+- [theSVG](https://thesvg.org)
 
 **Technology-Specific Sources**
 
