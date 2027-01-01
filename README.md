@@ -9,8 +9,8 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 - [Introduction](#introduction-)
   - [What It Does](#what-it-does)
   - [Why I Made It](#why-i-made-it)
-  - [Who Is It For?](#who-is-it-for)
-- [How to Use It](#how-to-use-it-)
+  - [Who It Is For](#who-it-is-for)
+- [Installation](#installation)
   - [1. Prerequisites](#1-prerequisites)
   - [2. Setup Steps](#2-setup-steps)
   - [3. Customization](#3-customization)
@@ -30,14 +30,14 @@ Places a low-opacity icon for the active file's language in the bottom-right cor
 
 When you jump between similar languages under the same color theme, like JavaScript and TypeScript, syntax highlighting and code structure can look almost identical at a glance, forcing a brief pause on every tab switch. This project adds a quiet visual cue so you immediately know which file or language you are in, without swapping themes or adding UI clutter.
 
-### Who Is It For?
+### Who It Is For
 
 - Maintainers working across polyglot repositories.
 - Developers who frequently juggle two or more similar programming languages.
 - Tutors who want to show which language is active without having to edit their videos.
 - Developers who just want that extra polish in their editor
   
-## How to Use It 🔧
+## Installation 🔧
 
 ### 1. Prerequisites
 
