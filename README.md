@@ -13,8 +13,8 @@ Subtle, per-language watermark icons for your VS Code editor canvas, giving you 
 - [Installation](#installation-)
   - [1. Prerequisites](#1-prerequisites)
   - [2. Setup Steps](#2-setup-steps)
-  - [3. Customization](#3-customization)
-  - [4. Supported Languages & Files](#4-supported-languages--files)
+  - [3. Supported Languages & Files](#3-supported-languages--files)
+  - [4. Customization](#4-customization)
 - [Suggestions & Issues](#suggestions--issues-)
 - [Trimming the Stylesheet](#trimming-the-stylesheet-)
 - [Icon Sources](#icon-sources-)
@@ -63,15 +63,9 @@ When you jump between similar languages under the same color theme, like JavaScr
    
 4. `watermarks.css` identifies the active file type using its language ID or file pattern. If a file type listed in the [supported languages and files table](#4-supported-languages--files) is matched by its language ID, but VS Code does not yet recognise that language, install the relevant language extension.
 
-> **Note on minimaps:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
+> **Tip:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
 
-### 3. Customization
-
-- **Variables and styling:** Edit the opacity and size of the watermarks through the custom properties under `:root` in `watermarks.css`. Individual watermark rules can also define their own overrides on top of the `:root` defaults.
-  
-- **Replacing icons:** Find the target watermark rule and replace the value inside `url(...)` with a Base64-encoded image string.
-
-### 4. Supported Languages & Files
+### 3. Supported Languages & Files
 
 This repository has already done the hunting for icons and color tuning across 100+ targets. Here's what's available:
 
@@ -227,6 +221,8 @@ This repository has already done the hunting for icons and color tuning across 1
 | 101 | Webpack config file | file-pattern: `webpack.config.*` | webpack.config.ts, webpack.config.js |
 | 102 | Legacy Tailwind config file | file-pattern: `*/tailwind.config.*` | tailwind.config.ts, tailwind.config.js |
 
+> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. These help distinguish the technology or purpose associated with a file from other files written in the same programming language (e.g., `eslint.config.ts` files).
+
 #### Manifests
 
 | # | Language / Target | Language ID / File Pattern | Example Filenames |
@@ -248,9 +244,17 @@ This repository has already done the hunting for icons and color tuning across 1
 | 112 | AGENTS.md | file-pattern: `*/AGENTS.md` | AGENTS.md |
 | 113 | LICENSE | file-pattern: `*/LICENSE`, `*/LICENSE.txt`, `*/LICENSE.md` | LICENSE.md |
 
-> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. These watermarks identify the technology or purpose associated with a file rather than the programming language it's written in, helping to distinguish such files from others written in the same language (e.g., `eslint.config.*` files).
+> ⭐ **Enjoying Language Watermarks?** If you find this project useful, consider giving the [repository](https://github.com/The-BigMan-tech/language-watermarks-vscode) a star. Your support is appreciated!
 
-> **Note:** In `watermarks.css`, language IDs are matched using `data-mode-id`, while file patterns are matched using `data-uri`.
+### 4. Customization
+
+If you don't like the default icons or their size, you can edit them in the `watermarks.css` file:
+
+- **Changing the opacity, size and positioning:** You can change those properties inside the `:root` block. Individual watermark rules can also define their own overrides on top of the `:root` defaults.
+  
+- **Replacing icons:** Find the target watermark rule and replace the value inside `url(...)` with a Base64-encoded image string.
+
+> **Tip:** In `watermarks.css`, language IDs are matched using `data-mode-id`, while file patterns are matched using `data-uri`.
 
 ## Suggestions & Issues 💬
 
@@ -278,15 +282,14 @@ The following platforms and websites provide the icons and graphic assets used i
 
 **Technology-Specific Sources**
 
-- [C3 Programming Language](https://c3-lang.org/) — Specifically for the C3 icon.
-- [CNCF Icons](https://cncf-icons.com/icons/kcl/) — Specifically for the KCL icon.
-  
+- [C3 Programming Language](https://c3-lang.org/) — C3 language icon.
+- [KCL](https://cncf-icons.com/icons/kcl/) — KCL icon (CNCF artwork).
+- [TSRX](https://tsrx.dev/) — TSRX mark/icon (MIT License).
+
+*This project is independently maintained and is not officially affiliated with or endorsed by the respective owners of the referenced brands, logos, or icon sources.*
+
 ## Credits & Disclaimer ⚠️
 
 This repository is released under the MIT License, but that license does not automatically extend to third-party icons and graphic assets included in `watermarks.css`. Each asset remains subject to its respective license and usage terms.
 
 Refer to the comments in `watermarks.css` for per-target icon sources, attribution details, license information, and modifications. Where licensing or redistribution permissions are unclear or restrictive, do not assume the asset can be redistributed; verify the applicable terms or obtain permission from the rights holder before doing so.
-
-This project is independently maintained and is not officially affiliated with or endorsed by the owners of the referenced brands, logos, or icon sources.
-
-> ⭐ **Enjoying Language Watermarks?** If you find this project useful, consider giving the [repository](https://github.com/The-BigMan-tech/language-watermarks-vscode) a star. Your support is appreciated!
