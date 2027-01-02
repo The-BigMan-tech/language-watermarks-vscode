@@ -289,8 +289,8 @@ The following platforms and websites provide the icons and graphic assets used i
 
 *This project is independently maintained and is not officially affiliated with or endorsed by the respective owners of the referenced brands, logos, or icon sources.*
 
-## Credits & Disclaimer ⚠️
+## Third-Party Assets & Attribution ⚠️
 
-This repository is released under the MIT License, but that license does not automatically extend to third-party icons and graphic assets included in `watermarks.css`. Each asset remains subject to its respective license and usage terms.
+This repository is released under the MIT License, but that license does not automatically extend to third-party icons and graphic assets included in `watermarks.css`. Each asset remains subject to its respective license and usage terms. Refer to the comments in `watermarks.css` for per-target icon sources, attribution details, license information, and modifications.
 
-Refer to the comments in `watermarks.css` for per-target icon sources, attribution details, license information, and modifications. Where licensing or redistribution permissions are unclear or restrictive, do not assume the asset can be redistributed; verify the applicable terms or obtain permission from the rights holder before doing so.
+Assets whose licenses or redistribution permissions cannot be verified will be reviewed. If the necessary permissions cannot be obtained, those assets will be removed from the repository or replaced with suitably licensed alternatives. Until then, do not assume that these assets can be redistributed; verify the applicable terms or obtain permission from the rights holder before doing so.
