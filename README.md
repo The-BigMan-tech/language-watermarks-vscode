@@ -287,7 +287,7 @@ The following platforms and websites provide the icons and graphic assets used i
 - [KCL](https://cncf-icons.com/icons/kcl/) — KCL icon (CNCF artwork).
 - [TSRX](https://tsrx.dev/) — TSRX mark/icon.
 
-*This project is independently maintained and is not officially affiliated with or endorsed by the respective owners of the referenced brands, logos, or icon sources.*
+*This project is independently maintained and is not officially affiliated with or endorsed by the respective owners of the referenced brands, logos, or icon sources. All trademarks and brand identities remain the property of their respective owners, and their inclusion does not grant any rights to use their respective trademarks*
 
 ## Third-Party Assets & Attribution ⚠️
 
