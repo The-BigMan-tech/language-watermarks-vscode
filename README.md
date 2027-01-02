@@ -61,7 +61,7 @@ When you jump between similar languages under the same color theme, like JavaScr
 
 3. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`), run **Enable Custom CSS and JS**, and restart VS Code.
    
-4. `watermarks.css` identifies the active file type using its language ID or file pattern. If a file type listed in the [supported languages and files table](#4-supported-languages--files) is matched by its language ID, but VS Code does not yet recognise that language, install the relevant language extension.
+4. `watermarks.css` identifies the active file type using its language ID or file pattern. If a file type listed in the [supported languages and files table](#3-supported-languages--files) is matched by its language ID, but VS Code does not yet recognise that language, install the relevant language extension.
 
 > **Tip:** In long files, minimaps extend into the same space where the watermarks are placed and can make the space look cluttered. If that bothers you, try disabling the minimap, enabling minimap auto-hide (`"editor.minimap.autohide": "mouseover"`), or increasing the watermark right offset in `watermarks.css`.
 
@@ -284,7 +284,7 @@ The following platforms and websites provide the icons and graphic assets used i
 
 - [C3 Programming Language](https://c3-lang.org/) — C3 language icon.
 - [KCL](https://cncf-icons.com/icons/kcl/) — KCL icon (CNCF artwork).
-- [TSRX](https://tsrx.dev/) — TSRX mark/icon (MIT License).
+- [TSRX](https://tsrx.dev/) — TSRX mark/icon.
 
 *This project is independently maintained and is not officially affiliated with or endorsed by the respective owners of the referenced brands, logos, or icon sources.*
 
