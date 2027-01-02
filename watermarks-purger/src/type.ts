@@ -127,6 +127,7 @@ type FilePatterns =
     | ".asm"
     | ".s"
     | ".nasm"
+    | ".tsrx"
     | ".d"
     | ".gemspec"
     | ".mysql.sql"
