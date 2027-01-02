@@ -221,7 +221,7 @@ This repository has already done the hunting for icons and color tuning across 1
 | 101 | Webpack config file | file-pattern: `webpack.config.*` | webpack.config.ts, webpack.config.js |
 | 102 | Legacy Tailwind config file | file-pattern: `*/tailwind.config.*` | tailwind.config.ts, tailwind.config.js |
 
-> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. These help distinguish the technology or purpose associated with a file from other files written in the same programming language (e.g., `eslint.config.ts` files).
+> **Note:** While this project primarily provides language-specific watermarks, some targets use technology-specific watermarks instead. For example, an `eslint.config.ts` file will receive a watermark that associates it with ESLint rather than TypeScript. This helps distinguish its purpose from other files written in the same programming language.
 
 #### Manifests
 
@@ -252,7 +252,7 @@ If you don't like the default icons or their size, you can edit them in the `wat
 
 - **Changing the opacity, size and positioning:** You can change those properties inside the `:root` block. Individual watermark rules can also define their own overrides on top of the `:root` defaults.
   
-- **Replacing icons:** Find the target watermark rule and replace the value inside `url(...)` with a Base64-encoded image string.
+- **Replacing icons:** Find the target watermark rule and replace the value inside `url(...)` with a Base64-encoded image string. Make sure to update or remove the comment above the rule so that its attribution and licensing details accurately reflect the replacement icon.
 
 > **Tip:** In `watermarks.css`, language IDs are matched using `data-mode-id`, while file patterns are matched using `data-uri`.
 
